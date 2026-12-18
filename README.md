@@ -56,7 +56,4 @@ To check that a file is the frozen version, compare `sha256sum <file>` with its 
 
 Code: MIT (see `LICENSE`). Text, protocol, results and figures: CC BY 4.0.
 
-## Use of AI tools
 
-Analysis code and draft text were prepared with the assistance of Claude (Anthropic) under the author's direction;
-the author specified the study and checked every result against the stored outputs.
