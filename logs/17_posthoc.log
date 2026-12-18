@@ -1,0 +1,49 @@
+[22:13:56] Adrenal Gland: ok
+[22:13:56] Artery - Coronary: ok
+[22:13:56] Artery - Aorta: ok
+[22:13:57] Artery - Tibial: ok
+[22:13:57] Brain - Anterior cingulate cortex (BA24): ok
+[22:13:57] Brain - Amygdala: ok
+[22:13:57] Brain - Cerebellar Hemisphere: ok
+[22:13:58] Brain - Caudate (basal ganglia): ok
+[22:13:58] Brain - Frontal Cortex (BA9): ok
+[22:13:58] Brain - Cerebellum: ok
+[22:13:58] Brain - Cortex: ok
+[22:13:58] Brain - Hippocampus: ok
+[22:13:58] Adipose - Visceral (Omentum): ok
+[22:13:58] Adipose - Subcutaneous: ok
+[22:13:58] Esophagus - Gastroesophageal Junction: ok
+[22:13:59] Esophagus - Mucosa: ok
+[22:13:59] Esophagus - Muscularis: ok
+[22:13:59] Brain - Hypothalamus: ok
+[22:13:59] Brain - Spinal cord (cervical c-1): ok
+[22:13:59] Brain - Putamen (basal ganglia): ok
+[22:13:59] Brain - Substantia nigra: ok
+[22:13:59] Brain - Nucleus accumbens (basal ganglia): ok
+[22:13:59] Minor Salivary Gland: ok
+[22:14:00] Nerve - Tibial: ok
+[22:14:00] Muscle - Skeletal: ok
+[22:14:00] Colon - Sigmoid: ok
+[22:14:00] Colon - Transverse: ok
+[22:14:00] Pancreas: ok
+[22:14:00] Pituitary: ok
+[22:14:01] Kidney - Cortex: ok
+[22:14:01] Heart - Atrial Appendage: ok
+[22:14:01] Breast - Mammary Tissue: ok
+[22:14:01] Liver: ok
+[22:14:02] Ovary: ok
+[22:14:02] Heart - Left Ventricle: ok
+[22:14:02] Stomach: ok
+[22:14:02] Uterus: ok
+[22:14:02] Vagina: ok
+[22:14:02] Testis: ok
+[22:14:02] Prostate: ok
+[22:14:02] Thyroid: ok
+[22:14:02] Lung: ok
+[22:14:03] Skin - Not Sun Exposed (Suprapubic): ok
+[22:14:03] Skin - Sun Exposed (Lower leg): ok
+[22:14:03] Small Intestine - Terminal Ileum: ok
+[22:14:03] Spleen: ok
+[22:14:06] Whole Blood: ok
+W3m (W3 covariates, marker genes removed): brain 13 body 17 diff -0.233 P 0.0040
+brain median -0.119 body median 0.114; runtime 13 s

@@ -1,0 +1,27 @@
+[20:55:05] genes 62700; canonical exons 297510
+[20:55:07]   GC chr1: 5516 genes
+[20:55:09]   GC chr10: 2348 genes
+[20:55:10]   GC chr11: 3383 genes
+[20:55:12]   GC chr12: 3053 genes
+[20:55:13]   GC chr13: 1409 genes
+[20:55:13]   GC chr14: 2274 genes
+[20:55:14]   GC chr15: 2260 genes
+[20:55:15]   GC chr16: 2602 genes
+[20:55:16]   GC chr17: 3100 genes
+[20:55:17]   GC chr18: 1227 genes
+[20:55:18]   GC chr19: 3010 genes
+[20:55:20]   GC chr2: 4190 genes
+[20:55:20]   GC chr20: 1462 genes
+[20:55:21]   GC chr21: 859 genes
+[20:55:21]   GC chr22: 1413 genes
+[20:55:23]   GC chr3: 3199 genes
+[20:55:25]   GC chr4: 2652 genes
+[20:55:26]   GC chr5: 2990 genes
+[20:55:28]   GC chr6: 3096 genes
+[20:55:30]   GC chr7: 3053 genes
+[20:55:31]   GC chr8: 2451 genes
+[20:55:32]   GC chr9: 2367 genes
+[20:55:32]   GC chrM: 37 genes
+[20:55:33]   GC chrX: 2453 genes
+[20:55:34]   GC chrY: 595 genes
+[20:55:34] DONE gene_features.parquet: 62700 genes, GC for 60999

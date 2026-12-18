@@ -1,0 +1,7 @@
+top keys: ['X', 'layers', 'obs', 'obsm', 'obsp', 'uns', 'var', 'varm', 'varp']
+obs n=244454 cols=['.aggregated_cells', '_index', 'age_days', 'alive', 'assay', 'atlas_id', 'cell_annotation_azimuth_l2', 'cell_type_unified_ensemble', 'count_upper_bound', 'dataset_id', 'disease', 'donor_id', 'empty_droplet', 'ethnicity_flagging_score', 'high_mitochondrion', 'imputed_ethnicity', 'inferred_distribution', 'inversed_inferred_distribution', 'is_immune', 'low_confidence_ethnicity', 'nfeature_expressed_threshold', 'sample_id', 'sample_identifier', 'scDblFinder.class', 'self_reported_ethnicity', 'tissue']
+var n=15404 cols=['_index']
+X: (244454, 15404)
+layers: {'encoding-type': 'dict', 'encoding-version': '0.1.0'}
+obsm: {'encoding-type': 'dict', 'encoding-version': '0.1.0'}
+uns: ['X_name']

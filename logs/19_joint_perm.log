@@ -1,0 +1,80 @@
+[22:24:22] blood | b memory | 10x3: rho -0.017 p 0.7613
+[22:24:26] blood | b memory | 10x5: rho 0.218 p 0.0089
+[22:24:30] blood | b naive | 10x3: rho -0.011 p 0.8353
+[22:24:34] blood | b naive | 10x5: rho 0.272 p 0.0002
+[22:24:37] blood | cd14 mono | 10x3: rho -0.207 p 0.0005
+[22:24:42] blood | cd14 mono | 10x5: rho 0.172 p 0.0282
+[22:24:46] blood | cd16 mono | 10x3: rho -0.106 p 0.0399
+[22:24:50] blood | cd16 mono | 10x5: rho 0.120 p 0.1412
+[22:24:55] blood | cd4 naive | 10x3: rho -0.100 p 0.0956
+[22:24:59] blood | cd4 naive | 10x5: rho 0.148 p 0.2452
+[22:25:05] blood | cd4 tcm | 10x3: rho -0.071 p 0.2410
+[22:25:09] blood | cd4 tcm | 10x5: rho 0.195 p 0.0992
+[22:25:12] blood | cd4 tem | 10x3: rho -0.010 p 0.7931
+[22:25:15] blood | cd4 tem | 10x5: rho 0.069 p 0.3495
+[22:25:19] blood | cd4 th1 em | 10x5: rho 0.120 p 0.0731
+[22:25:22] blood | cd4 th1/th17 em | 10x3: rho -0.035 p 0.3690
+[22:25:27] blood | cd4 th1/th17 em | 10x5: rho 0.211 p 0.0085
+[22:25:31] blood | cd4 th17 em | 10x5: rho 0.039 p 0.5568
+[22:25:35] blood | cd8 naive | 10x3: rho -0.225 p 0.0001
+[22:25:40] blood | cd8 naive | 10x5: rho 0.197 p 0.0653
+[22:25:42] blood | cd8 tcm | 10x3: rho -0.022 p 0.6500
+[22:25:47] blood | cd8 tcm | 10x5: rho 0.203 p 0.0184
+[22:25:51] blood | cd8 tem | 10x3: rho 0.017 p 0.7534
+[22:25:56] blood | cd8 tem | 10x5: rho 0.185 p 0.0573
+[22:26:00] blood | cdc | 10x5: rho 0.081 p 0.3226
+[22:26:03] blood | mait | 10x3: rho -0.061 p 0.1598
+[22:26:07] blood | mait | 10x5: rho 0.219 p 0.0119
+[22:26:11] blood | monocytic | 10x5: rho 0.043 p 0.5165
+[22:26:16] blood | nk | 10x3: rho 0.076 p 0.1784
+[22:26:20] blood | nk | 10x5: rho 0.225 p 0.0458
+[22:26:24] blood | pdc | 10x5: rho -0.096 p 0.3034
+[22:26:28] blood | t cd4 | 10x3: rho -0.043 p 0.3790
+[22:26:32] blood | t cd4 | 10x5: rho 0.239 p 0.0053
+[22:26:34] blood | t cd8 | 10x3: rho -0.028 p 0.5138
+[22:26:38] blood | t cd8 | 10x5: rho 0.107 p 0.2010
+[22:26:41] blood | tgd | 10x3: rho 0.000 p 0.9963
+[22:26:45] blood | tgd | 10x5: rho 0.127 p 0.1742
+[22:26:48] blood | treg | 10x3: rho 0.001 p 0.9820
+[22:26:52] blood | treg | 10x5: rho 0.287 p 0.0001
+[22:26:56] breast | endocrine | 10x3: rho 0.108 p 0.3447
+[22:27:02] breast | myoepithelial | 10x3: rho -0.314 p 0.0039
+[22:27:07] breast | stromal | 10x3: rho 0.020 p 0.8860
+[22:27:12] cortex of kidney | endothelial | 10x3: rho 0.039 p 0.7901
+[22:27:17] cortex of kidney | epithelial | 10x3: rho 0.156 p 0.3711
+[22:27:23] cortex of kidney | renal | 10x3: rho 0.106 p 0.4507
+[22:27:28] dorsolateral prefrontal cortex | glial | 10x3: rho 0.162 p 0.5798
+[22:27:34] dorsolateral prefrontal cortex | neuron | 10x3: rho 0.297 p 0.5040
+[22:27:39] dorsolateral prefrontal cortex | pericyte | 10x3: rho 0.154 p 0.2956
+[22:27:44] kidney | endothelial | 10x3: rho 0.266 p 0.2117
+[22:27:49] kidney | epithelial | 10x3: rho 0.329 p 0.0856
+[22:27:54] kidney | renal | 10x3: rho 0.437 p 0.0316
+[22:27:59] kidney | stromal | 10x3: rho 0.069 p 0.7569
+[22:28:03] lung parenchyma | cd14 mono | 10x5: rho -0.007 p 0.9656
+[22:28:07] lung parenchyma | endothelial | 10x5: rho 0.003 p 0.9861
+[22:28:12] lung parenchyma | epithelial | 10x5: rho 0.221 p 0.1773
+[22:28:16] lung parenchyma | macrophage | 10x5: rho 0.183 p 0.2358
+[22:28:21] lung parenchyma | pneumocyte | 10x5: rho 0.016 p 0.9224
+[22:28:26] lung | endothelial | 10x3: rho 0.316 p 0.0491
+[22:28:31] lung | macrophage | 10x3: rho 0.129 p 0.6841
+[22:28:36] lung | pneumocyte | 10x3: rho 0.155 p 0.4188
+[22:28:42] middle temporal gyrus | glial | 10x3: rho 0.030 p 0.9001
+[22:28:47] middle temporal gyrus | neuron | 10x3: rho 0.325 p 0.3442
+[22:28:53] peripheral region of retina | glial | 10x3: rho 0.224 p 0.2836
+[22:28:58] peripheral region of retina | neuron | 10x3: rho 0.298 p 0.4078
+[22:29:04] respiratory airway | epithelial | 10x3: rho -0.188 p 0.7153
+[22:29:09] respiratory airway | secretory | 10x3: rho -0.218 p 0.4944
+                                          test  n     obs      p
+  blood 10x5 - 10x3 median rho (paired labels) 17  0.2252 0.0092
+                         median rho blood 10x3 17 -0.0284 0.4042
+                         median rho blood 10x5 22  0.1783 0.0128
+                        median rho breast 10x3  3  0.0202 0.8622
+              median rho cortex of kidney 10x3  3  0.1065 0.4530
+median rho dorsolateral prefrontal cortex 10x3  3  0.1620 0.5040
+                        median rho kidney 10x3  4  0.2977 0.0810
+                          median rho lung 10x3  3  0.1549 0.3770
+               median rho lung parenchyma 10x5  5  0.0155 0.9108
+         median rho middle temporal gyrus 10x3  2  0.1770 0.5237
+   median rho peripheral region of retina 10x3  2  0.2609 0.2944
+            median rho respiratory airway 10x3  2 -0.2031 0.6218
+max |rho - frozen| 0.0 | q<0.05: 4 | p<0.05: 15 | runtime 326 s

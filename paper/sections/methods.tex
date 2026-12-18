@@ -1,0 +1,65 @@
+\subsection{Pre-registration}
+After a blinded coverage audit that read no expression values, the protocol was frozen with SHA-256 hashes before
+any age statistic was computed. Amendments A1 to A3 (implementation details, a redefinition of closure after a dry
+run on permuted ages, and a fix for constant features) were made before the main run. Amendment A4 (GTEx
+permutation null) was added after the main run, and amendments A5 and A6 (further checks) after drafting; all three
+are reported as post hoc. The main analysis was run once on real ages.
+
+\subsection{Single-cell data}
+cellNexus pseudobulk counts~\cite{shen2026zenodo} with cell-level metadata~\cite{shen2026cellnexus}. Rows were kept
+if the assay was 10x 3$'$ (v2, v3) or 10x 5$'$ (v1, v2), disease was normal and age at sampling was at least 18
+years. Full-length protocols were not analysed because no Smart-seq2 stratum reached the donor threshold (the
+largest had 5 donors). Counts were summed per donor, dataset, platform, chemistry version, tissue and cell type;
+within a stratum, a donor present in more than one dataset kept only the unit with more cells. Units needed at least
+20 cells and 10,000 counts. Genes were protein-coding, multi-exon (GENCODE v44 basic), not on chrY or chrM, and
+expressed at 1 count per million or more in at least half of the units. Library size was the total count over all
+genes, including mitochondrial genes; under N4 it was recomputed after the removed gene families.
+
+\subsection{Model and inference}
+Per gene, log2 counts per million (prior count 1) were regressed on age (decades), sex, log10 library size,
+chemistry version and dataset. The per-stratum statistic was $\rho$ between age coefficients and log10 intron
+length (gene span minus union exon length). Intervals came from 1,000 donor-cluster bootstrap draws within dataset
+(percentile method), with the gene set fixed. $P$ values came from 1,000 permutations of age within dataset and sex,
+two-sided. False discovery rate was controlled by the Benjamini--Hochberg method~\cite{benjamini1995controlling}.
+Classes were DECLINE ($\rho$ below zero, interval below zero, $q<0.05$), REVERSE (the mirror), ABSENT (interval within
+$-$0.05 to 0.05, the pre-registered smallest effect of interest) and INCONCLUSIVE. Tissue medians used a joint
+bootstrap that applies one donor draw per dataset to all strata of that dataset.
+
+\subsection{Normalisation and closure}
+N0 was log2 counts per million; N1 TMM~\cite{robinson2010scaling}; N2 median-of-ratios~\cite{love2014moderated};
+N3 size factors from 500 genes with the lowest coefficient of variation, chosen without age; N4 removal of ribosomal,
+mitochondrial, HLA, immediate-early, cytokine and S100A8/9 genes. Because $\rho$ is unchanged by per-unit size
+factors, a stratum was called closure-sensitive if its class changed under N4, or if, for a DECLINE stratum, the
+longest-intron quintile's mean age coefficient had an interval reaching zero under at least two of N1 to N3
+(amendment A2).
+
+\subsection{Mechanism}
+The age coefficient was regressed on standardised intron length, mature transcript length, 3$'$ UTR length, GC
+content, mean expression, transcript count and detection rate, with bootstrap intervals. Pre-registered calls:
+intron-driven (intron coefficient interval below zero, mature and 3$'$ UTR intervals not below zero),
+mature/3$'$UTR-driven (mature or 3$'$ UTR below zero, intron including zero), mixed (both) or unresolved (neither).
+
+\subsection{GTEx}
+GTEx v10 open-access gene counts and annotations~\cite{gtex2020atlas} were used, with one sample per donor and
+tissue. Tissues needed at least 100 samples before samples with missing covariates were removed. Age was coded as the
+midpoint of each 10-year band. Covariates entered in steps W1 to W5 (Results); death type (Hardy scale) was
+categorical. Composition scores were means of standardised marker genes (canonical markers in brain; the 50 top markers per
+cell type from matched cellNexus tissues in body; scores with at least 3 expressed markers; Additional file 1: Table
+S4), and marker genes were removed from the length statistic at W4 and W5.
+Brain-minus-body differences used a joint donor bootstrap. The degradation detector was $\rho$ between log10
+intron length and the coefficients of RIN, ischaemic time and the GTEx 3$'$-bias metric SM3PBMN.
+
+\subsection{Post hoc analyses (amendments A4 to A6)}
+For W1, W3 and W4, age was permuted 1,000 times across all GTEx donors, with one donor-to-age map per permutation
+shared by all tissues (null A), or within death-type category (null B). Per-tissue two-sided $P$ values were
+adjusted by Benjamini--Hochberg within each step; a tissue was called significant only if $q<0.05$ under both nulls.
+The brain-minus-body difference of median $\rho$ was tested against the same permutations, on all tissues and on the
+17 body tissues with composition scores; W3 was also refitted on the W4 gene set. Further checks used stored results:
+bootstrap bias, single-cell \textit{CDKN2A}, mechanism of REVERSE strata, gene span, per-dataset $\rho$ in blood and
+suspension type (cell or nucleus) from the cell metadata. Amendment A6 repeated the single-cell permutation with
+10,000 draws, using one donor-to-age map per draw (within dataset and sex) shared by all strata of a dataset, which
+also gave joint nulls for the blood platform difference in median $\rho$ over the 17 paired cell types and for tissue
+medians; and it extended nulls A and B to W5.
+
+\subsection{Software}
+Python 3.13 with NumPy, SciPy, pandas and statsmodels.

@@ -1,0 +1,12 @@
+tissue,platform,n_strata,DECLINE,REVERSE,ABSENT,path
+blood,10x3,17,2,0,0,C
+blood,10x5,22,0,2,0,mixed
+breast,10x3,3,0,0,0,null
+cortex of kidney,10x3,3,0,0,0,null
+dorsolateral prefrontal cortex,10x3,3,0,0,0,null
+kidney,10x3,4,0,0,0,null
+lung,10x3,3,0,0,0,null
+lung parenchyma,10x5,5,0,0,0,null
+middle temporal gyrus,10x3,2,0,0,0,null
+peripheral region of retina,10x3,2,0,0,0,null
+respiratory airway,10x3,2,0,0,0,null

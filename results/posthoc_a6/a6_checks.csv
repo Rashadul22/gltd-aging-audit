@@ -1,0 +1,4 @@
+id,value,description
+a6_susp_recorded,30,datasets with recorded suspension type
+a6_susp_single,29,"of these, single suspension type"
+a6_n_datasets,31,datasets contributing to primary strata

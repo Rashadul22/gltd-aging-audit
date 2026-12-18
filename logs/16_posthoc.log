@@ -1,0 +1,59 @@
+[21:46:25] Artery - Coronary: ok
+[21:46:25] Adrenal Gland: ok
+[21:46:25] Artery - Aorta: ok
+[21:46:26] Artery - Tibial: ok
+[21:46:28] Brain - Cerebellar Hemisphere: ok
+[21:46:28] Brain - Amygdala: ok
+[21:46:28] Brain - Anterior cingulate cortex (BA24): ok
+[21:46:28] Brain - Caudate (basal ganglia): ok
+[21:46:29] Adipose - Visceral (Omentum): ok
+[21:46:30] Adipose - Subcutaneous: ok
+[21:46:34] Brain - Cerebellum: ok
+[21:46:34] Brain - Frontal Cortex (BA9): ok
+[21:46:35] Brain - Cortex: ok
+[21:46:35] Brain - Hippocampus: ok
+[21:46:37] Brain - Spinal cord (cervical c-1): ok
+[21:46:37] Brain - Hypothalamus: ok
+[21:46:37] Brain - Nucleus accumbens (basal ganglia): ok
+[21:46:37] Brain - Putamen (basal ganglia): ok
+[21:46:38] Brain - Substantia nigra: ok
+[21:46:41] Esophagus - Gastroesophageal Junction: ok
+[21:46:42] Breast - Mammary Tissue: ok
+[21:46:42] Esophagus - Mucosa: ok
+[21:46:43] Esophagus - Muscularis: ok
+[21:46:44] Colon - Sigmoid: ok
+[21:46:45] Colon - Transverse: ok
+[21:46:46] Kidney - Cortex: ok
+[21:46:47] Liver: ok
+[21:46:47] Heart - Atrial Appendage: ok
+[21:46:47] Heart - Left Ventricle: ok
+[21:46:48] Minor Salivary Gland: ok
+[21:46:49] Muscle - Skeletal: ok
+[21:46:50] Nerve - Tibial: ok
+[21:46:51] Pancreas: ok
+[21:46:52] Ovary: ok
+[21:46:53] Lung: ok
+[21:46:53] Pituitary: ok
+[21:46:56] Prostate: ok
+[21:46:57] Stomach: ok
+[21:46:57] Small Intestine - Terminal Ileum: ok
+[21:46:58] Spleen: ok
+[21:46:58] Testis: ok
+[21:46:58] Skin - Not Sun Exposed (Suprapubic): ok
+[21:46:58] Uterus: ok
+[21:46:58] Skin - Sun Exposed (Lower leg): ok
+[21:46:58] Vagina: ok
+[21:46:59] Thyroid: ok
+[21:47:05] Whole Blood: ok
+# POST HOC (amendment A4): GTEx donor-age permutation null
+
+- W1 null A: brain-body median diff -0.247, permutation p = 0.0030, null SD 0.084
+- W1 null B: brain-body median diff -0.247, permutation p = 0.0110, null SD 0.067
+- W1: brain tissues with posthoc GLTD (rho<0, q<0.05 under A and B): 0/13; body: 0/34; median null SD of rho (A) 0.129
+- W3 null A: brain-body median diff -0.183, permutation p = 0.0130, null SD 0.073
+- W3 null B: brain-body median diff -0.183, permutation p = 0.0150, null SD 0.078
+- W3: brain tissues with posthoc GLTD (rho<0, q<0.05 under A and B): 0/13; body: 0/34; median null SD of rho (A) 0.126
+- W4 null A: brain-body median diff -0.163, permutation p = 0.0529, null SD 0.082
+- W4 null B: brain-body median diff -0.163, permutation p = 0.0569, null SD 0.086
+- W4: brain tissues with posthoc GLTD (rho<0, q<0.05 under A and B): 0/13; body: 0/17; median null SD of rho (A) 0.129
+

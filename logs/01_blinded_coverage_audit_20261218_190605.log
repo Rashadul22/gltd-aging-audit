@@ -1,0 +1,9 @@
+[19:06:05] python 3.13.5; script sha256=721e96961d0cce72
+[19:06:05] reading pseudobulk obs/var over HTTP range, column by column (X is NOT read)
+[19:10:16]   obs/.aggregated_cells n=244454
+[19:23:11]   obs/_index n=244454
+[19:26:05]   obs/age_days n=244454
+[19:26:32]   obs/alive n=244454
+[19:35:35]   obs/assay n=244454
+[19:45:37]   obs/atlas_id n=244454
+[19:52:42]   obs/cell_annotation_azimuth_l2 n=244454

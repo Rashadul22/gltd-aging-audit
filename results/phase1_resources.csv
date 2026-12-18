@@ -1,0 +1,11 @@
+item,GB
+cellNexus pseudobulk h5ad (optional local copy),11.09
+GTEx v10 gene reads gct.gz,0.94
+GTEx v10 gene TPM gct.gz (optional),2.26
+GENCODE v44 basic GTF,0.03
+GRCh38 primary assembly FASTA (GC%),0.95
+"derived parquet (pseudobulk subset, est.)",4.0
+TOTAL planned,19.27
+disk free now,92.4
+RAM total / available,34.1 / 14.6
+peak RAM per stratum block (500 x 15404 float64),0.062

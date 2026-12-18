@@ -1,0 +1,28 @@
+[21:21:21] DRY RUN: 478 specs, B=1000, P=1000
+[21:21:58]   25/478 done
+[21:22:25]   50/478 done
+[21:23:04]   75/478 done
+[21:23:27]   100/478 done
+[21:23:56]   125/478 done
+[21:24:29]   150/478 done
+[21:24:50]   175/478 done
+[21:25:13]   200/478 done
+[21:25:33]   225/478 done
+[21:25:49]   250/478 done
+[21:26:02]   275/478 done
+[21:26:16]   300/478 done
+[21:26:18] ERROR dorsolateral prefrontal cortex | neuron | 10x3 #primary: ture=signature)
+               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Lib\site-packages\numpy\linalg\_linalg.py", line 153, in _raise_linalgerror_svd_nonconvergence
+    raise LinAlgError("SVD did not converge")
+numpy.linalg.LinAlgError: SVD did not converge
+
+[21:26:30]   325/478 done
+[21:26:42]   350/478 done
+[21:26:56]   375/478 done
+[21:27:10]   400/478 done
+[21:27:30]   425/478 done
+[21:27:44]   450/478 done
+[21:28:00]   475/478 done
+[21:28:03] DONE H:\RESEARCH-PART-1\gltd_aging_audit\results\dryrun\p3_sc
+SC_DONE

@@ -1,0 +1,13 @@
+[20:24:55] python 3.13.5; script sha256=782aa0e18209783a
+[20:24:55] reading pseudobulk obs/var over HTTP range, column by column (X is NOT read)
+[20:25:22] pseudobulk obs rows=244454 genes=15404
+[20:25:22] input census_cell_metadata.2.3.0.parquet sha256=c1c523dea015e2c1 bytes=433860949
+[20:25:22] census sample meta rows=41937
+[20:25:23] donor units=68327
+[20:25:54] input gencode.v44.basic.annotation.gtf.gz sha256=3e52f82c63f8fd86 bytes=29570410
+[20:26:04] gene coverage {'cellnexus_genes': 15404, 'found_in_gencode_v44_basic': 15404, 'protein_coding': 13743, 'multi_exon (separable intron vs exon)': 14728, 'with_canonical_3utr': 13742}
+[20:26:04] input GTEx_Analysis_v10_Annotations_SubjectPhenotypesDS.txt sha256=2313caeaaf3718ac bytes=20292
+[20:26:04] input GTEx_Analysis_v10_Annotations_SampleAttributesDS.txt sha256=98c246b3855edf62 bytes=38497961
+[20:26:05] gtex 981 donors, 68 tissues
+[20:26:05] DONE results/blinded_coverage_report.md
+EXIT 0

@@ -1,0 +1,23 @@
+Several bulk transcriptome studies describe an age-associated imbalance in which long transcripts decline relative
+to short ones across tissues and species~\cite{stoeger2022aging,soheilinezhad2024time}. In mouse tissues, reduced
+transcriptional activity with age shifts expression toward short genes~\cite{parast2026diminished}. The pattern has
+been proposed as a systemic feature of ageing and a possible link between DNA damage, transcription elongation and
+age-related decline~\cite{soheilinezhad2024time,ibanezsole2022age}.
+
+Other data do not fit a single systemic mechanism. In ageing human brain, single-nucleus RNA-seq found long genes
+maintained or increased in neurons while short housekeeping genes declined~\cite{jeffries2025single}. A recent GTEx
+splicing analysis reports a negative gene-length relation in most brain regions but not across body tissues
+(preprint, not peer reviewed)~\cite{hemming2026older}. Single-cell atlases of ageing rarely test gene length
+directly~\cite{bartz2025hcata}.
+
+Gene-length correlations are also exposed to technical factors. Full-length and 3$'$-tagged protocols differ in
+gene-length detection bias~\cite{phipson2017gene}; RNA degradation produces 3$'$ bias that scales with transcript
+length; cell-type composition changes with age; and normalisation that fixes library size can create a relative
+decline of long genes when short, highly expressed genes rise (closure)~\cite{lu2025transcriptome}. Inference is a
+further issue: thousands of genes share one set of donors, so gene-level tests or resampling that ignores donor
+structure can overstate precision.
+
+We asked in which adult human tissues and pure cell types an age-associated long-gene decline survives donor-level
+inference and controls for platform, sample quality, composition and closure. The primary analyses were specified in a
+protocol frozen before any age statistic was computed; analyses added later (amendments A4 to A6) are labelled
+post hoc.

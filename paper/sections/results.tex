@@ -1,0 +1,196 @@
+\subsection{Design and data}
+
+The study followed a protocol frozen before any age statistic was computed (Fig.~\ref{fig:design}). Single-cell
+data came from the cellNexus pseudobulk archive~\cite{shen2026cellnexus,shen2026zenodo} (Table~\ref{tab:data};
+Additional file 1: Table S1). From 244,454 sample-by-cell-type rows, 92,110 met the inclusion rules (adult, normal,
+10x 3$'$ or 10x 5$'$). Counts were summed to one unit per donor, dataset, platform, tissue and cell type, and strata
+needed at least 25 donor units, an age span of at least 30 years and an age standard deviation of at least 8 years.
+Sixty-six strata from 31 datasets were analysed. Within each stratum, a per-gene linear model estimated the age
+coefficient (log2 expression per decade) adjusted for sex, library size, chemistry version and dataset; the
+statistic was the Spearman correlation ($\rho$) across genes between this coefficient and log10 intron length.
+Negative $\rho$ is the GLTD direction. Intervals came from a donor-cluster bootstrap and $P$ values from permutation
+of donor age within dataset and sex (Methods).
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig0_design.pdf}
+\caption{Study design. \textbf{a}, Order of work: the protocol was frozen after a coverage audit that read no
+expression values; the main analysis was run once; later analyses are labelled post hoc. \textbf{b}, Data: donor-level
+single-cell pseudobulk and GTEx bulk RNA-seq. \textbf{c}, Statistic: per gene, the age coefficient from a linear
+model; per stratum or tissue, $\rho$ between these coefficients and log10 intron length (schematic, not data).
+\textbf{d}, Inference with the donor as the unit and the pre-registered classes. \textbf{e}, Controls and
+alternative explanations tested. CPM, counts per million; BH, Benjamini--Hochberg.}
+\label{fig:design}
+\end{figure}
+
+\begin{table}[!t]
+\caption{Data and primary strata. Single-cell rows: tissue and platform groups of primary strata with the range of
+donor units and donor ages per group, the share of cells from nucleus suspensions in the contributing datasets
+(n/a, not recorded in the cell metadata) and the number of strata per pre-registered class (Decl., decline; Rev.,
+reverse; Inconcl., inconclusive; no stratum was classed absent). GTEx rows: donors per tissue; GTEx open-access ages
+are released in 10-year bands.}
+\label{tab:data}
+\footnotesize
+\input{tables/tab_data}
+\end{table}
+
+Blood strata were profiled as whole cells and brain strata entirely as nuclei (Table~\ref{tab:data}; post hoc, from
+the cell metadata). Suspension type was constant within 29 of the 30 datasets where it was recorded, so within a
+stratum the dataset term absorbs it, but between tissues it cannot be separated from tissue.
+
+Bulk data were GTEx v10~\cite{gtex2020atlas}: 47 tissues with 83 to 756 donors each (15,907 samples, one per donor
+and tissue; Additional file 1: Table S3). The model added covariates in five steps (W1 age only; W2 plus RIN and
+ischaemic time; W3 plus death type, sex, centre and batch year; W4 plus cell-composition scores; W5 plus intronic
+and 3$'$-bias read metrics).
+
+As pipeline checks, sex genes gave the expected signed effect in 63 of 63 mixed-sex strata. The age coefficient of
+\textit{CDKN2A}, a canonical ageing marker, had an interval above zero in 20 of 43 single-cell strata where it was
+expressed and below zero in 0 (post hoc).
+
+\subsection{Pure cell types: few classified strata, in both directions}
+
+Of 66 strata, 2 were classed DECLINE, 2 REVERSE and 62 INCONCLUSIVE; none met the equivalence criterion for ABSENT
+(Fig.~\ref{fig:sc}a). Tissue medians, with intervals from a joint bootstrap that keeps donors shared across cell
+types, included zero in every tissue except blood on 10x 5$'$ (0.178; 95\% CI 0.074 to 0.211), which was positive;
+blood on 10x 3$'$ was $-$0.028 ($-$0.061 to 0.004) (Fig.~\ref{fig:sc}b). Against a joint donor-age permutation
+(post hoc), the blood 10x 5$'$ median had $P=0.0128$, the blood 10x 3$'$ median $P=0.4042$, and no other tissue
+median had $P$ below 0.05. Outside blood, the 27 strata had 27 to 56 donors and a median interval width of 0.46, so
+moderate effects in either direction cannot be detected or excluded there.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2.pdf}
+\caption{Pure cell types. \textbf{a}, $\rho$ between the age coefficient and log10 intron length, with 95\%
+donor-bootstrap interval, for 66 primary strata grouped by tissue and platform; colour, pre-registered class.
+\textbf{b}, Median $\rho$ per tissue and platform with joint donor-bootstrap interval. \textbf{c}, Number of strata
+whose bootstrap interval excludes zero, with permutation $P<0.05$, and with Benjamini--Hochberg $q<0.05$. DLPFC,
+dorsolateral prefrontal cortex; MTG, middle temporal gyrus.}
+\label{fig:sc}
+\end{figure}
+
+The two DECLINE strata were blood CD14 monocytes ($\rho=-0.207$; 95\% CI $-$0.223 to $-$0.112; 565 donors) and CD8
+naive T cells ($-$0.225; $-$0.235 to $-$0.156; 612 donors), both on 10x 3$'$. The two REVERSE strata were B naive
+cells (0.272; 0.139 to 0.289; 396 donors) and regulatory T cells (0.287; 0.168 to 0.293; 355 donors), both on
+10x 5$'$.
+
+In brain, neurons had positive $\rho$ in dorsolateral prefrontal cortex (0.297; $-$0.339 to 0.429; $P=0.477$; 44
+donors) and middle temporal gyrus (0.325; $-$0.333 to 0.423; 46 donors). The direction agrees with single-nucleus
+data from ageing brain~\cite{jeffries2025single}, but these strata are small, the labels coarse and all brain data
+are from nuclei, so the data neither confirm nor exclude a neuronal effect.
+
+Using gene span instead of intron length gave the same answer: across strata, $\rho$ for the two metrics
+correlated at 1.0 and had the same sign in 65 of 66 (post hoc).
+
+\subsection{Bootstrap-only inference overstates gene-length correlations}
+
+Bootstrap intervals excluded zero in 25 strata, permutation $P$ was below 0.05 in 14, and 4 remained after
+false-discovery control (Fig.~\ref{fig:sc}c). Under one fixed permutation of donor age, stratum $\rho$ had a median
+magnitude of 0.059 and reached 0.43 (Fig.~\ref{fig:controls}a); this single draw is a pipeline check, not a
+calibration. Genes that are co-regulated share donor-level noise, so the age coefficients of thousands of genes are
+not independent and their correlation with any gene feature has a wide null distribution.
+
+The pre-registered 1,000 permutations limit the smallest attainable $P$. We therefore repeated the permutation with
+10,000 draws, using one donor-to-age map per draw shared by all cell types of a dataset (post hoc). The same 4
+strata had $q<0.05$ (largest $q$ 0.0082), 15 strata had $P<0.05$, and the next smallest $q$ was 0.051 (breast
+myoepithelial cells, $P=0.0039$), so the resolution of the main run did not limit the result.
+
+The bootstrap was also biased toward zero (post hoc): the mean bootstrap $\rho$ was a median 0.8 times the observed
+value across 48 strata with $|\rho|>0.05$, because resampled donors add noise to every age coefficient. Reflecting
+the intervals to correct this would make them exclude zero in 41 strata, which is further from the permutation
+result. Inference in this study therefore rests on the permutation $P$ values. The same bias makes the ABSENT
+criterion easier to meet than intended; no stratum met it.
+
+The pre-registered GTEx analysis used bootstrap intervals only. We therefore added a donor-age permutation null
+(post hoc, specified in amendment A4 before it was run): 1,000 permutations of age across all GTEx donors, shared by
+all tissues (null A), and a second null permuting age within death-type category (null B). The median null standard
+deviation of $\rho$ per tissue was 0.129 at W1 and 0.126 at W3.
+
+\subsection{Bulk brain differs from body as a group, but no single region is significant}
+
+With age only, 12 of 13 brain regions had negative $\rho$ (median $-$0.195), and bootstrap intervals were below zero
+in 9 (Fig.~\ref{fig:gtex}a). Body tissues did not show the pattern: 12 of 34 had negative $\rho$, 10 had intervals
+above zero, and the median was 0.052. In the post hoc permutation analysis, no brain region and no body tissue was
+significant after Benjamini--Hochberg adjustment at any step under both nulls (Fig.~\ref{fig:gtex}a--c).
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1.pdf}
+\caption{GTEx brain and body tissues against a donor-age permutation null. \textbf{a--c}, $\rho$ between the age
+coefficient and log10 intron length per tissue with age only (\textbf{a}, W1), adding sample quality, death type,
+sex, centre and batch (\textbf{b}, W3), and adding cell composition (\textbf{c}, W4); blue, brain; grey, body. Grey
+bars, central 95\% of $\rho$ under 1,000 donor-age permutations (null A, post hoc). Filled points, permutation
+$P<0.05$ before adjustment; after Benjamini--Hochberg adjustment, taking for each tissue the larger $q$ of the two
+nulls, the smallest $q$ was 0.47 (W1), 0.141 (W3), 0.12 (W4) and 0.488 (W5). \textbf{d}, Brain-minus-body difference in median
+$\rho$ (orange) with the 95\% range under null A, for the 13 brain regions and the same 17 body tissues at every
+step; W5 adds intronic and 3$'$-bias read metrics. GTEx v10, one sample per donor and tissue.}
+\label{fig:gtex}
+\end{figure}
+
+Composition scores existed for all brain regions and 17 body tissues (markers in Additional file 1: Table S4), so we
+compared brain with the same 17 body tissues at every step (post hoc; Fig.~\ref{fig:gtex}d). The brain median was
+$-$0.195 with age only, $-$0.156 at W2, $-$0.119 at W3, $-$0.166 at W4 and $-$0.113 at W5; the median of the 17 body
+tissues was 0.104, 0.112, 0.113, $-$0.002 and $-$0.004. The brain-minus-body difference was $-$0.298 with age only
+(null A $P=0.001$; null B $P=0.008$), $-$0.232 after quality and death-type adjustment ($P=0.004$ and 0.005),
+$-$0.163 after composition adjustment ($P=0.0529$ and 0.0569) and $-$0.109 after adding read metrics ($P=0.1968$
+and 0.2128). Composition adjustment did not weaken the brain median; it narrowed the difference because the
+positive body correlations fell to about zero. Removing the marker genes alone, without composition covariates,
+changed per-tissue $\rho$ by at most 0.014. Adding intronic and 3$'$-bias read metrics then reduced the brain
+median. The bulk brain signal is therefore a difference between groups of tissues, not a robust effect within any
+region, and it depends on adjustment for read metrics. The body-wide decline reported in earlier bulk
+analyses~\cite{stoeger2022aging} was not reproduced with donor-level inference in this release.
+
+\subsection{In blood, the direction depends on cohort and chemistry}
+
+Seventeen blood cell types had primary strata on both 10x 3$'$ and 10x 5$'$. In all 17, $\rho$ was higher on 10x
+5$'$ (difference 0.08 to 0.42), and the bootstrap interval of the difference excluded zero in 16
+(Fig.~\ref{fig:platform}). The difference in median $\rho$ between platforms was 0.225 (joint donor-age permutation
+$P=0.0092$; post hoc), and it kept its sign in a common age window (S3) and after thinning all units to the same
+depth (S4). Each platform's donors come mostly from one dataset (Additional file 1: Table S1). The large 10x 5$'$
+dataset (median 370 donors per stratum) contributed to 21 of the 22 10x 5$'$ strata, and 20 of these 21 had
+$\rho>0$; within the large 10x 3$'$ dataset (median 508), 4 of 17 had $\rho>0$, so the majority sign differed between
+the two cohorts rather than the sign in every cell type. Three small datasets of about 11 donors per stratum had
+$\rho>0$ in 8 of 9 and 2 of 2 strata (10x 5$'$) and in 3 of 3 (10x 3$'$) (post hoc). Platform and cohort therefore
+cannot be separated.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3.pdf}
+\caption{In blood, the direction depends on cohort and chemistry. \textbf{a}, $\rho$ per cell type on 10x 3$'$ and
+10x 5$'$. \textbf{b}, Difference (10x 5$'$ minus 10x 3$'$) with 95\% donor-bootstrap interval for all donors, a
+common age window (S3) and data thinned to equal depth (S4). Difference in median $\rho$ over the 17 cell types,
+0.225 (joint donor-age permutation $P=0.0092$; post hoc). Each platform's donors come mainly from one dataset.}
+\label{fig:platform}
+\end{figure}
+
+\subsection{Controls and mechanism of the classified strata}
+
+The degradation detector behaved as expected (Fig.~\ref{fig:controls}b): the coefficient of RIN correlated
+positively with log10 intron length (median $\rho$ 0.19; interval excluding zero in 91\% of tissues) and the
+coefficient of the GTEx 3$'$-bias metric negatively (median $-$0.2; 79\%), so the model can detect length-related
+quality effects. The age coefficient of \textit{CDKN2A} had an interval above zero in 21 of 27 GTEx tissues where it
+was expressed (Fig.~\ref{fig:controls}c).
+
+For CD14 monocytes, decline was closure-sensitive: the longest-intron quintile did not fall under alternative
+normalisations while the shortest rose (Fig.~\ref{fig:controls}d). In a joint regression of the age coefficient on
+gene features, mature transcript length had a negative coefficient in both DECLINE strata. In CD14 monocytes intron
+length did not contribute (call: mature/3$'$UTR-driven); in CD8 naive T cells both intron and mature length had
+negative coefficients (call: mixed) (Fig.~\ref{fig:controls}e). Neither met the pre-registered intron-driven rule,
+which requires a negative intron coefficient with no negative mature or 3$'$ UTR coefficient. The two REVERSE strata
+mirrored this (post hoc; same standardised scale): mature length had positive coefficients (B naive 0.018, lower
+bound 0.011; regulatory T 0.022, lower bound 0.016), intron length had positive coefficients several times smaller
+(0.0025 and 0.0038), and 3$'$ UTR length had negative coefficients (all seven features in Additional file 1: Table
+S5). In blood, the classified strata in both directions follow mature transcript length more than intron length.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig4.pdf}
+\caption{Controls and the two DECLINE strata. \textbf{a}, $\rho$ per stratum for real ages and for one fixed age
+permutation. \textbf{b}, $\rho$ between log10 intron length and the coefficients of RIN, ischaemic time and 3$'$ bias
+(GTEx metric SM3PBMN) per GTEx tissue; filled, interval excludes zero; bar, median. \textbf{c}, \textit{CDKN2A} age
+coefficient per GTEx tissue (W3) with 95\% interval; green, interval above zero. \textbf{d}, Mean age coefficient of
+the shortest and longest intron-length quintiles under five normalisations (N0 log2 counts per million; N1 TMM; N2
+median-of-ratios; N3 invariant-gene size factors; N4 high-abundance gene families removed) for the two DECLINE
+strata. \textbf{e}, Standardised coefficients of five of the seven gene features (transcript count and detection
+rate not shown; all in Additional file 1: Table S5) on the age coefficient for the same strata.}
+\label{fig:controls}
+\end{figure}

@@ -1,0 +1,89 @@
+H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Lib\site-packages\pandas\core\computation\expressions.py:22: UserWarning: Pandas requires version '2.11.0' or newer of 'numexpr' (version '2.10.1' currently installed).
+  from pandas.core.computation.check import (
+H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Lib\site-packages\pandas\core\arrays\masked.py:63: UserWarning: Pandas requires version '1.5.0' or newer of 'bottleneck' (version '1.4.2' currently installed).
+  from pandas.core import (
+[18:09:48] python 3.13.5; script sha256=8428099732747bbc
+[18:09:48] reading pseudobulk obs/var over HTTP range (X is NOT read)
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\Lib\site-packages\aiohttp\client_proto.py", line 92, in connection_lost
+    uncompleted = self._parser.feed_eof()
+  File "aiohttp/_http_parser.pyx", line 511, in aiohttp._http_parser.HttpParser.feed_eof
+aiohttp.http_exceptions.ContentLengthError: 400, message:
+  Not enough data for satisfy content length header.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "H:\RESEARCH-PART-1\gltd_aging_audit\scripts\01_blinded_coverage_audit.py", line 401, in <module>
+    main()
+    ~~~~^^
+  File "H:\RESEARCH-PART-1\gltd_aging_audit\scripts\01_blinded_coverage_audit.py", line 353, in main
+    obs, var = load_pb_obs(); log(f"pseudobulk obs rows={len(obs)} genes={len(var)}")
+               ~~~~~~~~~~~^^
+  File "H:\RESEARCH-PART-1\gltd_aging_audit\scripts\01_blinded_coverage_audit.py", line 96, in load_pb_obs
+    obs = ad.io.read_elem(f["obs"]) if hasattr(ad, "io") else ad.experimental.read_elem(f["obs"])
+          ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Lib\site-packages\anndata\_io\specs\registry.py", line 509, in read_elem
+    return Reader(_REGISTRY).read_elem(elem)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Lib\site-packages\anndata\_io\utils.py", line 491, in func_wrapper
+    return func(*args, **kwargs)
+  File "H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Lib\site-packages\anndata\_io\specs\registry.py", line 340, in read_elem
+    return read_func(elem)
+  File "H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Lib\site-packages\anndata\_io\specs\methods.py", line 1255, in read_dataframe
+    {name: _reader.read_elem(elem[k]) for name, k in columns},
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Lib\site-packages\anndata\_io\utils.py", line 491, in func_wrapper
+    return func(*args, **kwargs)
+  File "H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Lib\site-packages\anndata\_io\specs\registry.py", line 340, in read_elem
+    return read_func(elem)
+  File "H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Lib\site-packages\anndata\_io\specs\methods.py", line 1476, in _read_nullable
+    _reader.read_elem(elem["values"]),
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Lib\site-packages\anndata\_io\utils.py", line 491, in func_wrapper
+    return func(*args, **kwargs)
+  File "H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Lib\site-packages\anndata\_io\specs\registry.py", line 340, in read_elem
+    return read_func(elem)
+  File "H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Lib\site-packages\anndata\_io\specs\methods.py", line 713, in read_array
+    return np.asarray(elem[()])
+                      ~~~~^^^^
+  File "h5py\\_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py\\_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "C:\ProgramData\anaconda3\Lib\site-packages\h5py\_hl\dataset.py", line 781, in __getitem__
+    return self._fast_reader.read(args)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "h5py\\_selector.pyx", line 376, in h5py._selector.Reader.read
+  File "h5py\\h5fd.pyx", line 162, in h5py.h5fd.H5FD_fileobj_read
+  File "C:\ProgramData\anaconda3\Lib\site-packages\fsspec\spec.py", line 2101, in readinto
+    data = self.read(out.nbytes)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\fsspec\implementations\http.py", line 627, in read
+    return super().read(length)
+           ~~~~~~~~~~~~^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\fsspec\spec.py", line 2083, in read
+    out = self.cache._fetch(self.loc, self.loc + length)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\fsspec\caching.py", line 545, in _fetch
+    self.cache = self.fetcher(start, bend)
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\fsspec\asyn.py", line 118, in wrapper
+    return sync(self.loop, func, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\Lib\site-packages\fsspec\asyn.py", line 103, in sync
+    raise return_result
+  File "C:\ProgramData\anaconda3\Lib\site-packages\fsspec\asyn.py", line 56, in _runner
+    result[0] = await coro
+                ^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\fsspec\implementations\http.py", line 696, in async_fetch_range
+    out = await r.read()
+          ^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\aiohttp\client_reqrep.py", line 1214, in read
+    self._body = await self.content.read()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\aiohttp\streams.py", line 415, in read
+    block = await self.readany()
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\Lib\site-packages\aiohttp\streams.py", line 437, in readany
+    await self._wait("readany")
+  File "C:\ProgramData\anaconda3\Lib\site-packages\aiohttp\streams.py", line 344, in _wait
+    await waiter
+aiohttp.client_exceptions.ClientPayloadError: Response payload is not completed: <ContentLengthError: 400, message='Not enough data for satisfy content length header.'>
+Error raised while reading key 'values' of <class 'h5py._hl.dataset.Dataset'> from /obs/age_days
+EXIT 1

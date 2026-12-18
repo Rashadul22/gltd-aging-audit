@@ -1,0 +1,32 @@
+  error: subprocess-exited-with-error
+  
+  Building wheel for tiledbsoma (pyproject.toml) did not run successfully.
+  exit code: 1
+  
+  [5 lines of output]
+  running bdist_wheel
+  Checking: C:\Users\User\AppData\Local\Temp\pip-install-cg5g6z_s\tiledbsoma_b5d8c57c82d242828d4e3ea44cf632df\dist_links\dist\lib\tiledbsoma.dll exists: False
+  Checking: C:\Users\User\AppData\Local\Temp\pip-install-cg5g6z_s\tiledbsoma_b5d8c57c82d242828d4e3ea44cf632df\dist_links\dist\bin\tiledbsoma.dll exists: False
+  Could not find module 'tiledbsoma.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+  error: [WinError 2] The system cannot find the file specified
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for tiledbsoma
+
+[notice] A new release of pip is available: 25.1.1 -> 26.3.1
+[notice] To update, run: H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Scripts\python.exe -m pip install --upgrade pip
+ERROR: Failed to build installable wheels for some pyproject.toml based projects (tiledbsoma)
+EXIT 1
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+numba 0.61.0 requires numpy<2.2,>=1.24, but you have numpy 2.4.6 which is incompatible.
+streamlit 1.45.1 requires pandas<3,>=1.4.0, but you have pandas 3.1.2 which is incompatible.
+
+[notice] A new release of pip is available: 25.1.1 -> 26.3.1
+[notice] To update, run: H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Scripts\python.exe -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.1.1 -> 26.3.1
+[notice] To update, run: H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Scripts\python.exe -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.1.1 -> 26.3.1
+[notice] To update, run: H:\RESEARCH-PART-1\gltd_aging_audit\.venv\Scripts\python.exe -m pip install --upgrade pip

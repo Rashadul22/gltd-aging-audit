@@ -1,0 +1,57 @@
+id,value,description
+rv_boot_shrink_median,0.8,median ratio bootstrap-mean rho / observed rho (|rho|>0.05)
+rv_boot_shrink_n,48,strata in shrinkage ratio
+rv_basic_excl0,41,strata whose basic (reflected) bootstrap interval excludes 0
+rv_nb_n,27,non-blood primary strata
+rv_nb_units_min,27,non-blood min donors
+rv_nb_units_max,56,non-blood max donors
+rv_nb_ciwidth_median,0.46,non-blood median bootstrap interval width
+rv_sc_cdkn2a_pos,20,single-cell strata with CDKN2A age beta CI > 0
+rv_sc_cdkn2a_neg,0,single-cell strata with CDKN2A age beta CI < 0
+rv_sc_cdkn2a_n,43,single-cell strata with CDKN2A estimated
+rv_rev_bnaive_mature,0.018,blood | b naive | 10x5: mature-length coefficient
+rv_rev_bnaive_mature_lo,0.011,blood | b naive | 10x5: mature lo
+rv_rev_bnaive_intron,0.0025,blood | b naive | 10x5: intron coefficient
+rv_rev_treg_mature,0.022,blood | treg | 10x5: mature-length coefficient
+rv_rev_treg_mature_lo,0.016,blood | treg | 10x5: mature lo
+rv_rev_treg_intron,0.0038,blood | treg | 10x5: intron coefficient
+rv_span_corr,1.0,corr of rho(intron) and rho(span) across strata
+rv_span_sign,65,strata with same sign intron vs span
+rv_ds_10x3_3faad104_pos,4/17,blood 10x3 dataset 3faad104: strata with rho>0
+rv_ds_10x3_3faad104_units,508,blood 10x3 dataset 3faad104: median donor units
+rv_ds_10x3_5e717147_pos,3/3,blood 10x3 dataset 5e717147: strata with rho>0
+rv_ds_10x3_5e717147_units,11,blood 10x3 dataset 5e717147: median donor units
+rv_ds_10x5_2a498ace_pos,8/9,blood 10x5 dataset 2a498ace: strata with rho>0
+rv_ds_10x5_2a498ace_units,11,blood 10x5 dataset 2a498ace: median donor units
+rv_ds_10x5_30cd5311_pos,2/2,blood 10x5 dataset 30cd5311: strata with rho>0
+rv_ds_10x5_30cd5311_units,12,blood 10x5 dataset 30cd5311: median donor units
+rv_ds_10x5_b0e547f0_pos,20/21,blood 10x5 dataset b0e547f0: strata with rho>0
+rv_ds_10x5_b0e547f0_units,370,blood 10x5 dataset b0e547f0: median donor units
+rv_nuc_blood,0.0,blood: share of cells from nucleus suspensions
+rv_nuc_breast,0.21,breast: share of cells from nucleus suspensions
+rv_nuc_cortexofkidney,0.79,cortex of kidney: share of cells from nucleus suspensions
+rv_nuc_dorsolateralprefrontalcortex,1.0,dorsolateral prefrontal cortex: share of cells from nucleus suspensions
+rv_nuc_kidney,0.29,kidney: share of cells from nucleus suspensions
+rv_nuc_lung,0.15,lung: share of cells from nucleus suspensions
+rv_nuc_middletemporalgyrus,1.0,middle temporal gyrus: share of cells from nucleus suspensions
+rv_nuc_peripheralregionofretina,0.97,peripheral region of retina: share of cells from nucleus suspensions
+rv_b17_W1_A_diff,-0.298,brain-body (same 17 body tissues) W1 null A
+rv_b17_W1_A_p,0.001,permutation P same-17 W1 null A
+rv_b17_W1_B_diff,-0.298,brain-body (same 17 body tissues) W1 null B
+rv_b17_W1_B_p,0.008,permutation P same-17 W1 null B
+rv_minq_W1,0.47,"smallest per-tissue q (max of A,B) at W1"
+rv_b17_W3_A_diff,-0.232,brain-body (same 17 body tissues) W3 null A
+rv_b17_W3_A_p,0.004,permutation P same-17 W3 null A
+rv_b17_W3_B_diff,-0.232,brain-body (same 17 body tissues) W3 null B
+rv_b17_W3_B_p,0.005,permutation P same-17 W3 null B
+rv_minq_W3,0.141,"smallest per-tissue q (max of A,B) at W3"
+rv_b17_W4_A_diff,-0.163,brain-body (same 17 body tissues) W4 null A
+rv_b17_W4_A_p,0.0529,permutation P same-17 W4 null A
+rv_b17_W4_B_diff,-0.163,brain-body (same 17 body tissues) W4 null B
+rv_b17_W4_B_p,0.0569,permutation P same-17 W4 null B
+rv_minq_W4,0.12,"smallest per-tissue q (max of A,B) at W4"
+rv_w3m_maxdiff,0.014,max |W3 marker-free - W3| per tissue
+rv_W2_brain_med,-0.156,brain median rho W2
+rv_W2_body_med,0.098,body median rho W2
+rv_W5_brain_med,-0.113,brain median rho W5
+rv_W5_body_med,-0.004,body median rho W5

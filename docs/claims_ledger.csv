@@ -1,0 +1,261 @@
+id,value,description,source,label
+flow_0,244454,inclusion flow: all rows,p3_11_inclusion_flow.csv,pre-registered
+flow_1,128641,inclusion flow: 10x 3'/5',p3_11_inclusion_flow.csv,pre-registered
+flow_2,104577,inclusion flow: normal,p3_11_inclusion_flow.csv,pre-registered
+flow_3,92110,inclusion flow: adult age_days,p3_11_inclusion_flow.csv,pre-registered
+flow_4,92110,inclusion flow: stage-age agreement,p3_11_inclusion_flow.csv,pre-registered
+flow_5,92110,inclusion flow: not doublet,p3_11_inclusion_flow.csv,pre-registered
+sc_n_strata,66,primary strata analysed,p3_sc_primary_strata.csv,pre-registered
+sc_n_DECLINE,2,strata classed DECLINE (N0),p3_sc_primary_strata.csv,pre-registered
+sc_n_REVERSE,2,strata classed REVERSE (N0),p3_sc_primary_strata.csv,pre-registered
+sc_n_INCONCLUSIVE,62,strata classed INCONCLUSIVE (N0),p3_sc_primary_strata.csv,pre-registered
+sc_n_ABSENT,0,strata classed ABSENT (N0),p3_sc_primary_strata.csv,pre-registered
+sc_ci_excl0,25,strata with bootstrap CI excluding 0,p3_sc_primary_strata.csv,pre-registered
+sc_perm_p05,14,strata with permutation p < 0.05,p3_sc_primary_strata.csv,pre-registered
+sc_q05,4,strata with BH q < 0.05,p3_sc_primary_strata.csv,pre-registered
+sc_median_rho,0.107,median rho across strata,p3_sc_primary_strata.csv,pre-registered
+sc_share_pos,0.73,share of strata with rho > 0,p3_sc_primary_strata.csv,pre-registered
+sc_nc_max,0.43,max |rho| under one fixed age permutation,p3_sc_primary_strata.csv,pre-registered
+sc_nc_median,0.059,median |rho| under one fixed age permutation,p3_sc_primary_strata.csv,pre-registered
+sc_nc_false,0,null-calibration strata classed DECLINE/REVERSE,p3_sc_primary_strata.csv,pre-registered
+sc_p2_pass,63,strata passing signed sex check,p3_sc_primary_strata.csv,pre-registered
+sc_p2_n,63,strata with sex check,p3_sc_primary_strata.csv,pre-registered
+sc_blood_bnaive_10x5_N0_rho,0.272,blood | b naive | 10x5: N0_rho,p3_sc_primary_strata.csv,pre-registered
+sc_blood_bnaive_10x5_N0_lo,0.139,blood | b naive | 10x5: N0_lo,p3_sc_primary_strata.csv,pre-registered
+sc_blood_bnaive_10x5_N0_hi,0.289,blood | b naive | 10x5: N0_hi,p3_sc_primary_strata.csv,pre-registered
+sc_blood_bnaive_10x5_N0_p,0.001,blood | b naive | 10x5: N0_p,p3_sc_primary_strata.csv,pre-registered
+sc_blood_bnaive_10x5_n_units,396.0,blood | b naive | 10x5: n_units,p3_sc_primary_strata.csv,pre-registered
+sc_blood_cd14mono_10x3_N0_rho,-0.207,blood | cd14 mono | 10x3: N0_rho,p3_sc_primary_strata.csv,pre-registered
+sc_blood_cd14mono_10x3_N0_lo,-0.223,blood | cd14 mono | 10x3: N0_lo,p3_sc_primary_strata.csv,pre-registered
+sc_blood_cd14mono_10x3_N0_hi,-0.112,blood | cd14 mono | 10x3: N0_hi,p3_sc_primary_strata.csv,pre-registered
+sc_blood_cd14mono_10x3_N0_p,0.001,blood | cd14 mono | 10x3: N0_p,p3_sc_primary_strata.csv,pre-registered
+sc_blood_cd14mono_10x3_n_units,565.0,blood | cd14 mono | 10x3: n_units,p3_sc_primary_strata.csv,pre-registered
+sc_blood_cd8naive_10x3_N0_rho,-0.225,blood | cd8 naive | 10x3: N0_rho,p3_sc_primary_strata.csv,pre-registered
+sc_blood_cd8naive_10x3_N0_lo,-0.235,blood | cd8 naive | 10x3: N0_lo,p3_sc_primary_strata.csv,pre-registered
+sc_blood_cd8naive_10x3_N0_hi,-0.156,blood | cd8 naive | 10x3: N0_hi,p3_sc_primary_strata.csv,pre-registered
+sc_blood_cd8naive_10x3_N0_p,0.001,blood | cd8 naive | 10x3: N0_p,p3_sc_primary_strata.csv,pre-registered
+sc_blood_cd8naive_10x3_n_units,612.0,blood | cd8 naive | 10x3: n_units,p3_sc_primary_strata.csv,pre-registered
+sc_blood_treg_10x5_N0_rho,0.287,blood | treg | 10x5: N0_rho,p3_sc_primary_strata.csv,pre-registered
+sc_blood_treg_10x5_N0_lo,0.168,blood | treg | 10x5: N0_lo,p3_sc_primary_strata.csv,pre-registered
+sc_blood_treg_10x5_N0_hi,0.293,blood | treg | 10x5: N0_hi,p3_sc_primary_strata.csv,pre-registered
+sc_blood_treg_10x5_N0_p,0.001,blood | treg | 10x5: N0_p,p3_sc_primary_strata.csv,pre-registered
+sc_blood_treg_10x5_n_units,355.0,blood | treg | 10x5: n_units,p3_sc_primary_strata.csv,pre-registered
+sc_dorsolateralprefrontalcortex_glial_10x3_N0_rho,0.162,dorsolateral prefrontal cortex | glial | 10x3: N0_rho,p3_sc_primary_strata.csv,pre-registered
+sc_dorsolateralprefrontalcortex_glial_10x3_N0_lo,-0.277,dorsolateral prefrontal cortex | glial | 10x3: N0_lo,p3_sc_primary_strata.csv,pre-registered
+sc_dorsolateralprefrontalcortex_glial_10x3_N0_hi,0.297,dorsolateral prefrontal cortex | glial | 10x3: N0_hi,p3_sc_primary_strata.csv,pre-registered
+sc_dorsolateralprefrontalcortex_glial_10x3_N0_p,0.586,dorsolateral prefrontal cortex | glial | 10x3: N0_p,p3_sc_primary_strata.csv,pre-registered
+sc_dorsolateralprefrontalcortex_glial_10x3_n_units,44.0,dorsolateral prefrontal cortex | glial | 10x3: n_units,p3_sc_primary_strata.csv,pre-registered
+sc_dorsolateralprefrontalcortex_neuron_10x3_N0_rho,0.297,dorsolateral prefrontal cortex | neuron | 10x3: N0_rho,p3_sc_primary_strata.csv,pre-registered
+sc_dorsolateralprefrontalcortex_neuron_10x3_N0_lo,-0.339,dorsolateral prefrontal cortex | neuron | 10x3: N0_lo,p3_sc_primary_strata.csv,pre-registered
+sc_dorsolateralprefrontalcortex_neuron_10x3_N0_hi,0.429,dorsolateral prefrontal cortex | neuron | 10x3: N0_hi,p3_sc_primary_strata.csv,pre-registered
+sc_dorsolateralprefrontalcortex_neuron_10x3_N0_p,0.477,dorsolateral prefrontal cortex | neuron | 10x3: N0_p,p3_sc_primary_strata.csv,pre-registered
+sc_dorsolateralprefrontalcortex_neuron_10x3_n_units,44.0,dorsolateral prefrontal cortex | neuron | 10x3: n_units,p3_sc_primary_strata.csv,pre-registered
+sc_middletemporalgyrus_glial_10x3_N0_rho,0.03,middle temporal gyrus | glial | 10x3: N0_rho,p3_sc_primary_strata.csv,pre-registered
+sc_middletemporalgyrus_glial_10x3_N0_lo,-0.396,middle temporal gyrus | glial | 10x3: N0_lo,p3_sc_primary_strata.csv,pre-registered
+sc_middletemporalgyrus_glial_10x3_N0_hi,0.164,middle temporal gyrus | glial | 10x3: N0_hi,p3_sc_primary_strata.csv,pre-registered
+sc_middletemporalgyrus_glial_10x3_N0_p,0.9,middle temporal gyrus | glial | 10x3: N0_p,p3_sc_primary_strata.csv,pre-registered
+sc_middletemporalgyrus_glial_10x3_n_units,44.0,middle temporal gyrus | glial | 10x3: n_units,p3_sc_primary_strata.csv,pre-registered
+sc_middletemporalgyrus_neuron_10x3_N0_rho,0.325,middle temporal gyrus | neuron | 10x3: N0_rho,p3_sc_primary_strata.csv,pre-registered
+sc_middletemporalgyrus_neuron_10x3_N0_lo,-0.333,middle temporal gyrus | neuron | 10x3: N0_lo,p3_sc_primary_strata.csv,pre-registered
+sc_middletemporalgyrus_neuron_10x3_N0_hi,0.423,middle temporal gyrus | neuron | 10x3: N0_hi,p3_sc_primary_strata.csv,pre-registered
+sc_middletemporalgyrus_neuron_10x3_N0_p,0.342,middle temporal gyrus | neuron | 10x3: N0_p,p3_sc_primary_strata.csv,pre-registered
+sc_middletemporalgyrus_neuron_10x3_n_units,46.0,middle temporal gyrus | neuron | 10x3: n_units,p3_sc_primary_strata.csv,pre-registered
+sc_peripheralregionofretina_glial_10x3_N0_rho,0.224,peripheral region of retina | glial | 10x3: N0_rho,p3_sc_primary_strata.csv,pre-registered
+sc_peripheralregionofretina_glial_10x3_N0_lo,-0.165,peripheral region of retina | glial | 10x3: N0_lo,p3_sc_primary_strata.csv,pre-registered
+sc_peripheralregionofretina_glial_10x3_N0_hi,0.438,peripheral region of retina | glial | 10x3: N0_hi,p3_sc_primary_strata.csv,pre-registered
+sc_peripheralregionofretina_glial_10x3_N0_p,0.279,peripheral region of retina | glial | 10x3: N0_p,p3_sc_primary_strata.csv,pre-registered
+sc_peripheralregionofretina_glial_10x3_n_units,29.0,peripheral region of retina | glial | 10x3: n_units,p3_sc_primary_strata.csv,pre-registered
+sc_peripheralregionofretina_neuron_10x3_N0_rho,0.298,peripheral region of retina | neuron | 10x3: N0_rho,p3_sc_primary_strata.csv,pre-registered
+sc_peripheralregionofretina_neuron_10x3_N0_lo,-0.38,peripheral region of retina | neuron | 10x3: N0_lo,p3_sc_primary_strata.csv,pre-registered
+sc_peripheralregionofretina_neuron_10x3_N0_hi,0.502,peripheral region of retina | neuron | 10x3: N0_hi,p3_sc_primary_strata.csv,pre-registered
+sc_peripheralregionofretina_neuron_10x3_N0_p,0.425,peripheral region of retina | neuron | 10x3: N0_p,p3_sc_primary_strata.csv,pre-registered
+sc_peripheralregionofretina_neuron_10x3_n_units,30.0,peripheral region of retina | neuron | 10x3: n_units,p3_sc_primary_strata.csv,pre-registered
+tm_blood_10x3_median_rho,-0.028,tissue median rho blood 10x3: median_rho,p3_sc_tissue_medians.csv,pre-registered
+tm_blood_10x3_lo,-0.061,tissue median rho blood 10x3: lo,p3_sc_tissue_medians.csv,pre-registered
+tm_blood_10x3_hi,0.004,tissue median rho blood 10x3: hi,p3_sc_tissue_medians.csv,pre-registered
+tm_blood_10x5_median_rho,0.178,tissue median rho blood 10x5: median_rho,p3_sc_tissue_medians.csv,pre-registered
+tm_blood_10x5_lo,0.074,tissue median rho blood 10x5: lo,p3_sc_tissue_medians.csv,pre-registered
+tm_blood_10x5_hi,0.211,tissue median rho blood 10x5: hi,p3_sc_tissue_medians.csv,pre-registered
+tm_breast_10x3_median_rho,0.02,tissue median rho breast 10x3: median_rho,p3_sc_tissue_medians.csv,pre-registered
+tm_breast_10x3_lo,-0.139,tissue median rho breast 10x3: lo,p3_sc_tissue_medians.csv,pre-registered
+tm_breast_10x3_hi,0.127,tissue median rho breast 10x3: hi,p3_sc_tissue_medians.csv,pre-registered
+tm_cortexofkidney_10x3_median_rho,0.106,tissue median rho cortex of kidney 10x3: median_rho,p3_sc_tissue_medians.csv,pre-registered
+tm_cortexofkidney_10x3_lo,-0.051,tissue median rho cortex of kidney 10x3: lo,p3_sc_tissue_medians.csv,pre-registered
+tm_cortexofkidney_10x3_hi,0.242,tissue median rho cortex of kidney 10x3: hi,p3_sc_tissue_medians.csv,pre-registered
+tm_dorsolateralprefrontalcortex_10x3_median_rho,0.162,tissue median rho dorsolateral prefrontal cortex 10x3: median_rho,p3_sc_tissue_medians.csv,pre-registered
+tm_dorsolateralprefrontalcortex_10x3_lo,-0.262,tissue median rho dorsolateral prefrontal cortex 10x3: lo,p3_sc_tissue_medians.csv,pre-registered
+tm_dorsolateralprefrontalcortex_10x3_hi,0.297,tissue median rho dorsolateral prefrontal cortex 10x3: hi,p3_sc_tissue_medians.csv,pre-registered
+tm_kidney_10x3_median_rho,0.298,tissue median rho kidney 10x3: median_rho,p3_sc_tissue_medians.csv,pre-registered
+tm_kidney_10x3_lo,-0.096,tissue median rho kidney 10x3: lo,p3_sc_tissue_medians.csv,pre-registered
+tm_kidney_10x3_hi,0.433,tissue median rho kidney 10x3: hi,p3_sc_tissue_medians.csv,pre-registered
+tm_lung_10x3_median_rho,0.155,tissue median rho lung 10x3: median_rho,p3_sc_tissue_medians.csv,pre-registered
+tm_lung_10x3_lo,-0.132,tissue median rho lung 10x3: lo,p3_sc_tissue_medians.csv,pre-registered
+tm_lung_10x3_hi,0.335,tissue median rho lung 10x3: hi,p3_sc_tissue_medians.csv,pre-registered
+tm_lungparenchyma_10x5_median_rho,0.016,tissue median rho lung parenchyma 10x5: median_rho,p3_sc_tissue_medians.csv,pre-registered
+tm_lungparenchyma_10x5_lo,-0.138,tissue median rho lung parenchyma 10x5: lo,p3_sc_tissue_medians.csv,pre-registered
+tm_lungparenchyma_10x5_hi,0.23,tissue median rho lung parenchyma 10x5: hi,p3_sc_tissue_medians.csv,pre-registered
+tm_middletemporalgyrus_10x3_median_rho,0.177,tissue median rho middle temporal gyrus 10x3: median_rho,p3_sc_tissue_medians.csv,pre-registered
+tm_middletemporalgyrus_10x3_lo,-0.349,tissue median rho middle temporal gyrus 10x3: lo,p3_sc_tissue_medians.csv,pre-registered
+tm_middletemporalgyrus_10x3_hi,0.28,tissue median rho middle temporal gyrus 10x3: hi,p3_sc_tissue_medians.csv,pre-registered
+tm_peripheralregionofretina_10x3_median_rho,0.261,tissue median rho peripheral region of retina 10x3: median_rho,p3_sc_tissue_medians.csv,pre-registered
+tm_peripheralregionofretina_10x3_lo,-0.235,tissue median rho peripheral region of retina 10x3: lo,p3_sc_tissue_medians.csv,pre-registered
+tm_peripheralregionofretina_10x3_hi,0.447,tissue median rho peripheral region of retina 10x3: hi,p3_sc_tissue_medians.csv,pre-registered
+tm_respiratoryairway_10x3_median_rho,-0.203,tissue median rho respiratory airway 10x3: median_rho,p3_sc_tissue_medians.csv,pre-registered
+tm_respiratoryairway_10x3_lo,-0.503,tissue median rho respiratory airway 10x3: lo,p3_sc_tissue_medians.csv,pre-registered
+tm_respiratoryairway_10x3_hi,0.261,tissue median rho respiratory airway 10x3: hi,p3_sc_tissue_medians.csv,pre-registered
+m1_n_labels,17,blood labels on both platforms,p3_module1_platform.csv,pre-registered
+m1_delta_pos,17,labels with rho_10x5 > rho_10x3,p3_module1_platform.csv,pre-registered
+m1_delta_ci,16,labels with delta CI excluding 0,p3_module1_platform.csv,pre-registered
+m1_delta_min,0.08,min delta,p3_module1_platform.csv,pre-registered
+m1_delta_max,0.42,max delta,p3_module1_platform.csv,pre-registered
+gt_n_tissues,47,GTEx tissues analysed,p3_gtex/results.parquet,pre-registered
+gt_n_brain,13,brain tissues,p3_gtex/results.parquet,pre-registered
+gt_brain_W1_neg,12,brain tissues W1 rho < 0,p3_gtex/results.parquet,pre-registered
+gt_brain_W1_cineg,9,brain tissues W1 CI < 0 (bootstrap),p3_gtex/results.parquet,pre-registered
+gt_brain_W3_cineg,3,brain tissues W3 CI < 0 (bootstrap),p3_gtex/results.parquet,pre-registered
+gt_brain_W4_cineg,3,brain tissues W4 CI < 0 (bootstrap),p3_gtex/results.parquet,pre-registered
+gt_n_min,83,smallest donors per GTEx tissue,p3_gtex/results.parquet,pre-registered
+gt_n_max,756,largest donors per GTEx tissue,p3_gtex/results.parquet,pre-registered
+gt_n_samples,15907,GTEx samples analysed (one per donor per tissue),p3_gtex/results.parquet,pre-registered
+gt_body_W1_neg,12,body tissues W1 rho < 0,p3_gtex/results.parquet,pre-registered
+gt_body_W1_cipos,10,body tissues W1 CI > 0,p3_gtex/results.parquet,pre-registered
+gt_brain_W1_median,-0.195,brain median rho W1,p3_gtex/results.parquet,pre-registered
+gt_body_W1_median,0.052,body median rho W1,p3_gtex/results.parquet,pre-registered
+gt_brain_W3_median,-0.119,brain median rho W3,p3_gtex/results.parquet,pre-registered
+gt_body_W3_median,0.064,body median rho W3,p3_gtex/results.parquet,pre-registered
+gt_brain_W4_median,-0.166,brain median rho W4,p3_gtex/results.parquet,pre-registered
+gt_body_W4_median,-0.002,body median rho W4,p3_gtex/results.parquet,pre-registered
+gt_body_W4_n,17,body tissues with composition scores,p3_gtex/results.parquet,pre-registered
+p3_SMRIN_median,0.19,median rho of SMRIN coefficient with length,p3_gtex/results.parquet,pre-registered
+p3_SMRIN_share,0.91,share tissues SMRIN CI excl 0,p3_gtex/results.parquet,pre-registered
+p3_SM3PBMN_median,-0.2,median rho of SM3PBMN coefficient with length,p3_gtex/results.parquet,pre-registered
+p3_SM3PBMN_share,0.79,share tissues SM3PBMN CI excl 0,p3_gtex/results.parquet,pre-registered
+p3_SMTSISCH_median,0.01,median rho of SMTSISCH coefficient with length,p3_gtex/results.parquet,pre-registered
+p3_SMTSISCH_share,0.23,share tissues SMTSISCH CI excl 0,p3_gtex/results.parquet,pre-registered
+cdkn2a_pos,21,tissues CDKN2A age beta CI > 0,p3_gtex/results.parquet,pre-registered
+cdkn2a_n,27,tissues with CDKN2A,p3_gtex/results.parquet,pre-registered
+ph_W1_nullsd,0.129,median null SD of rho W1,posthoc/p4_gtex_perm.csv,POST HOC (A4)
+ph_W1_sig,0,tissues significant under both nulls W1,posthoc/p4_gtex_perm.csv,POST HOC (A4)
+ph_W3_nullsd,0.126,median null SD of rho W3,posthoc/p4_gtex_perm.csv,POST HOC (A4)
+ph_W3_sig,0,tissues significant under both nulls W3,posthoc/p4_gtex_perm.csv,POST HOC (A4)
+ph_W4_nullsd,0.129,median null SD of rho W4,posthoc/p4_gtex_perm.csv,POST HOC (A4)
+ph_W4_sig,0,tissues significant under both nulls W4,posthoc/p4_gtex_perm.csv,POST HOC (A4)
+ph_W1_A_diff,-0.247,brain-body median diff W1 null A,posthoc/p4_gtex_perm_summary.md,POST HOC (A4)
+ph_W1_A_p,0.003,permutation p brain-body W1 null A,posthoc/p4_gtex_perm_summary.md,POST HOC (A4)
+ph_W1_B_diff,-0.247,brain-body median diff W1 null B,posthoc/p4_gtex_perm_summary.md,POST HOC (A4)
+ph_W1_B_p,0.011,permutation p brain-body W1 null B,posthoc/p4_gtex_perm_summary.md,POST HOC (A4)
+ph_W3_A_diff,-0.183,brain-body median diff W3 null A,posthoc/p4_gtex_perm_summary.md,POST HOC (A4)
+ph_W3_A_p,0.013,permutation p brain-body W3 null A,posthoc/p4_gtex_perm_summary.md,POST HOC (A4)
+ph_W3_B_diff,-0.183,brain-body median diff W3 null B,posthoc/p4_gtex_perm_summary.md,POST HOC (A4)
+ph_W3_B_p,0.015,permutation p brain-body W3 null B,posthoc/p4_gtex_perm_summary.md,POST HOC (A4)
+ph_W4_A_diff,-0.163,brain-body median diff W4 null A,posthoc/p4_gtex_perm_summary.md,POST HOC (A4)
+ph_W4_A_p,0.0529,permutation p brain-body W4 null A,posthoc/p4_gtex_perm_summary.md,POST HOC (A4)
+ph_W4_B_diff,-0.163,brain-body median diff W4 null B,posthoc/p4_gtex_perm_summary.md,POST HOC (A4)
+ph_W4_B_p,0.0569,permutation p brain-body W4 null B,posthoc/p4_gtex_perm_summary.md,POST HOC (A4)
+rv_boot_shrink_median,0.8,median ratio bootstrap-mean rho / observed rho (|rho|>0.05),posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_boot_shrink_n,48,strata in shrinkage ratio,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_basic_excl0,41,strata whose basic (reflected) bootstrap interval excludes 0,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_nb_n,27,non-blood primary strata,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_nb_units_min,27,non-blood min donors,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_nb_units_max,56,non-blood max donors,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_nb_ciwidth_median,0.46,non-blood median bootstrap interval width,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_sc_cdkn2a_pos,20,single-cell strata with CDKN2A age beta CI > 0,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_sc_cdkn2a_neg,0,single-cell strata with CDKN2A age beta CI < 0,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_sc_cdkn2a_n,43,single-cell strata with CDKN2A estimated,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_rev_bnaive_mature,0.018,blood | b naive | 10x5: mature-length coefficient,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_rev_bnaive_mature_lo,0.011,blood | b naive | 10x5: mature lo,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_rev_bnaive_intron,0.0025,blood | b naive | 10x5: intron coefficient,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_rev_treg_mature,0.022,blood | treg | 10x5: mature-length coefficient,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_rev_treg_mature_lo,0.016,blood | treg | 10x5: mature lo,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_rev_treg_intron,0.0038,blood | treg | 10x5: intron coefficient,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_span_corr,1.0,corr of rho(intron) and rho(span) across strata,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_span_sign,65,strata with same sign intron vs span,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_ds_10x3_3faad104_pos,4/17,blood 10x3 dataset 3faad104: strata with rho>0,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_ds_10x3_3faad104_units,508,blood 10x3 dataset 3faad104: median donor units,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_ds_10x3_5e717147_pos,3/3,blood 10x3 dataset 5e717147: strata with rho>0,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_ds_10x3_5e717147_units,11,blood 10x3 dataset 5e717147: median donor units,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_ds_10x5_2a498ace_pos,8/9,blood 10x5 dataset 2a498ace: strata with rho>0,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_ds_10x5_2a498ace_units,11,blood 10x5 dataset 2a498ace: median donor units,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_ds_10x5_30cd5311_pos,2/2,blood 10x5 dataset 30cd5311: strata with rho>0,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_ds_10x5_30cd5311_units,12,blood 10x5 dataset 30cd5311: median donor units,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_ds_10x5_b0e547f0_pos,20/21,blood 10x5 dataset b0e547f0: strata with rho>0,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_ds_10x5_b0e547f0_units,370,blood 10x5 dataset b0e547f0: median donor units,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_nuc_blood,0.0,blood: share of cells from nucleus suspensions,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_nuc_breast,0.21,breast: share of cells from nucleus suspensions,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_nuc_cortexofkidney,0.79,cortex of kidney: share of cells from nucleus suspensions,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_nuc_dorsolateralprefrontalcortex,1.0,dorsolateral prefrontal cortex: share of cells from nucleus suspensions,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_nuc_kidney,0.29,kidney: share of cells from nucleus suspensions,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_nuc_lung,0.15,lung: share of cells from nucleus suspensions,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_nuc_middletemporalgyrus,1.0,middle temporal gyrus: share of cells from nucleus suspensions,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_nuc_peripheralregionofretina,0.97,peripheral region of retina: share of cells from nucleus suspensions,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_b17_W1_A_diff,-0.298,brain-body (same 17 body tissues) W1 null A,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_b17_W1_A_p,0.001,permutation P same-17 W1 null A,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_b17_W1_B_diff,-0.298,brain-body (same 17 body tissues) W1 null B,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_b17_W1_B_p,0.008,permutation P same-17 W1 null B,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_minq_W1,0.47,"smallest per-tissue q (max of A,B) at W1",posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_b17_W3_A_diff,-0.232,brain-body (same 17 body tissues) W3 null A,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_b17_W3_A_p,0.004,permutation P same-17 W3 null A,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_b17_W3_B_diff,-0.232,brain-body (same 17 body tissues) W3 null B,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_b17_W3_B_p,0.005,permutation P same-17 W3 null B,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_minq_W3,0.141,"smallest per-tissue q (max of A,B) at W3",posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_b17_W4_A_diff,-0.163,brain-body (same 17 body tissues) W4 null A,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_b17_W4_A_p,0.0529,permutation P same-17 W4 null A,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_b17_W4_B_diff,-0.163,brain-body (same 17 body tissues) W4 null B,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_b17_W4_B_p,0.0569,permutation P same-17 W4 null B,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_minq_W4,0.12,"smallest per-tissue q (max of A,B) at W4",posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_w3m_maxdiff,0.014,max |W3 marker-free - W3| per tissue,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_W2_brain_med,-0.156,brain median rho W2,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_W2_body_med,0.098,body median rho W2,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_W5_brain_med,-0.113,brain median rho W5,posthoc_a5/review_checks.csv,POST HOC (A5)
+rv_W5_body_med,-0.004,body median rho W5,posthoc_a5/review_checks.csv,POST HOC (A5)
+a6_joint_q05,4,"strata q<0.05, joint 10,000 permutations",posthoc_a6/sc_joint_perm.csv,POST HOC (A6)
+a6_joint_p05,15,"strata p<0.05, joint 10,000 permutations",posthoc_a6/sc_joint_perm.csv,POST HOC (A6)
+a6_p_bnaive,0.0002,blood | b naive | 10x5 joint p,posthoc_a6/sc_joint_perm.csv,POST HOC (A6)
+a6_q_bnaive,0.0044,blood | b naive | 10x5 joint q,posthoc_a6/sc_joint_perm.csv,POST HOC (A6)
+a6_p_cd14mono,0.0005,blood | cd14 mono | 10x3 joint p,posthoc_a6/sc_joint_perm.csv,POST HOC (A6)
+a6_q_cd14mono,0.0082,blood | cd14 mono | 10x3 joint q,posthoc_a6/sc_joint_perm.csv,POST HOC (A6)
+a6_p_cd8naive,0.0001,blood | cd8 naive | 10x3 joint p,posthoc_a6/sc_joint_perm.csv,POST HOC (A6)
+a6_q_cd8naive,0.0033,blood | cd8 naive | 10x3 joint q,posthoc_a6/sc_joint_perm.csv,POST HOC (A6)
+a6_p_treg,0.0001,blood | treg | 10x5 joint p,posthoc_a6/sc_joint_perm.csv,POST HOC (A6)
+a6_q_treg,0.0033,blood | treg | 10x5 joint q,posthoc_a6/sc_joint_perm.csv,POST HOC (A6)
+a6_next_q,0.051,smallest q among other strata: breast | myoepithelial | 10x3,posthoc_a6/sc_joint_perm.csv,POST HOC (A6)
+a6_next_p,0.0039,its joint p,posthoc_a6/sc_joint_perm.csv,POST HOC (A6)
+a6_sum0_obs,0.225,blood 10x5 - 10x3 median rho (paired labels),posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum0_p,0.0092,blood 10x5 - 10x3 median rho (paired labels) P,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum1_obs,-0.028,median rho blood 10x3,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum1_p,0.4042,median rho blood 10x3 P,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum2_obs,0.178,median rho blood 10x5,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum2_p,0.0128,median rho blood 10x5 P,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum3_obs,0.020,median rho breast 10x3,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum3_p,0.8622,median rho breast 10x3 P,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum4_obs,0.106,median rho cortex of kidney 10x3,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum4_p,0.4530,median rho cortex of kidney 10x3 P,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum5_obs,0.162,median rho dorsolateral prefrontal cortex 10x3,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum5_p,0.5040,median rho dorsolateral prefrontal cortex 10x3 P,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum6_obs,0.298,median rho kidney 10x3,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum6_p,0.0810,median rho kidney 10x3 P,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum7_obs,0.155,median rho lung 10x3,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum7_p,0.3770,median rho lung 10x3 P,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum8_obs,0.016,median rho lung parenchyma 10x5,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum8_p,0.9108,median rho lung parenchyma 10x5 P,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum9_obs,0.177,median rho middle temporal gyrus 10x3,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum9_p,0.5237,median rho middle temporal gyrus 10x3 P,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum10_obs,0.261,median rho peripheral region of retina 10x3,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum10_p,0.2944,median rho peripheral region of retina 10x3 P,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum11_obs,-0.203,median rho respiratory airway 10x3,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_sum11_p,0.6218,median rho respiratory airway 10x3 P,posthoc_a6/sc_joint_summary.csv,POST HOC (A6)
+a6_w5_0,-0.113,W5 permutation summary value,posthoc_a6/p6_w5_summary.txt,POST HOC (A6)
+a6_w5_1,-0.004,W5 permutation summary value,posthoc_a6/p6_w5_summary.txt,POST HOC (A6)
+a6_w5_2,-0.109,W5 permutation summary value,posthoc_a6/p6_w5_summary.txt,POST HOC (A6)
+a6_w5_3,0.1968,W5 permutation summary value,posthoc_a6/p6_w5_summary.txt,POST HOC (A6)
+a6_w5_4,0.488,W5 permutation summary value,posthoc_a6/p6_w5_summary.txt,POST HOC (A6)
+a6_w5_5,0.2128,W5 permutation summary value,posthoc_a6/p6_w5_summary.txt,POST HOC (A6)
+a6_w5_6,0.485,W5 permutation summary value,posthoc_a6/p6_w5_summary.txt,POST HOC (A6)
+a6_susp_recorded,30,datasets with recorded suspension type,posthoc_a6/a6_checks.csv,POST HOC (A6)
+a6_susp_single,29,"of these, single suspension type",posthoc_a6/a6_checks.csv,POST HOC (A6)
+a6_n_datasets,31,datasets contributing to primary strata,posthoc_a6/a6_checks.csv,POST HOC (A6)
+gt_body17_W1_median,0.104,"median rho, 17 body tissues with composition scores, W1",p3_gtex/results.parquet,"pre-registered output, fixed-set summary post hoc (A5)"
+gt_body17_W2_median,0.112,"median rho, 17 body tissues with composition scores, W2",p3_gtex/results.parquet,"pre-registered output, fixed-set summary post hoc (A5)"
+gt_body17_W3_median,0.113,"median rho, 17 body tissues with composition scores, W3",p3_gtex/results.parquet,"pre-registered output, fixed-set summary post hoc (A5)"
+gt_body17_W4_median,-0.002,"median rho, 17 body tissues with composition scores, W4",p3_gtex/results.parquet,"pre-registered output, fixed-set summary post hoc (A5)"
+gt_body17_W5_median,-0.004,"median rho, 17 body tissues with composition scores, W5",p3_gtex/results.parquet,"pre-registered output, fixed-set summary post hoc (A5)"

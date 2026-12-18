@@ -1,0 +1,49 @@
+[21:20:13] DRY RUN: 47 tissues, B=1000
+[21:20:57]   Artery - Coronary: ok
+[21:20:57]   Brain - Amygdala: ok
+[21:20:58]   Adrenal Gland: ok
+[21:20:59]   Brain - Anterior cingulate cortex (BA24): ok
+[21:21:02]   Adipose - Visceral (Omentum): ok
+[21:21:03]   Brain - Caudate (basal ganglia): ok
+[21:21:03]   Brain - Cerebellar Hemisphere: ok
+[21:21:08]   Artery - Aorta: ok
+[21:21:08]   Adipose - Subcutaneous: ok
+[21:21:17]   Artery - Tibial: ok
+[21:21:47]   Brain - Hippocampus: ok
+[21:21:48]   Brain - Cerebellum: ok
+[21:21:48]   Brain - Frontal Cortex (BA9): ok
+[21:21:50]   Brain - Cortex: ok
+[21:21:53]   Brain - Hypothalamus: ok
+[21:21:53]   Brain - Putamen (basal ganglia): ok
+[21:21:53]   Brain - Spinal cord (cervical c-1): ok
+[21:21:53]   Brain - Substantia nigra: ok
+[21:21:54]   Brain - Nucleus accumbens (basal ganglia): ok
+[21:22:25]   Breast - Mammary Tissue: ok
+[21:22:43]   Kidney - Cortex: ok
+[21:22:52]   Esophagus - Gastroesophageal Junction: ok
+[21:22:53]   Liver: ok
+[21:23:03]   Colon - Sigmoid: ok
+[21:23:06]   Esophagus - Muscularis: ok
+[21:23:08]   Colon - Transverse: ok
+[21:23:09]   Heart - Left Ventricle: ok
+[21:23:11]   Heart - Atrial Appendage: ok
+[21:23:11]   Esophagus - Mucosa: ok
+[21:23:26]   Minor Salivary Gland: ok
+[21:23:51]   Lung: ok
+[21:23:53]   Ovary: ok
+[21:23:58]   Pancreas: ok
+[21:24:04]   Pituitary: ok
+[21:24:09]   Prostate: ok
+[21:24:10]   Nerve - Tibial: ok
+[21:24:13]   Muscle - Skeletal: ok
+[21:24:22]   Small Intestine - Terminal Ileum: ok
+[21:24:41]   Skin - Not Sun Exposed (Suprapubic): ok
+[21:24:47]   Skin - Sun Exposed (Lower leg): ok
+[21:24:49]   Spleen: ok
+[21:24:50]   Uterus: ok
+[21:24:51]   Stomach: ok
+[21:24:52]   Vagina: ok
+[21:25:00]   Testis: ok
+[21:25:11]   Thyroid: ok
+[21:25:21]   Whole Blood: ok
+[21:25:21] DONE H:\RESEARCH-PART-1\gltd_aging_audit\results\dryrun\p3_gtex

@@ -1,0 +1,24 @@
+[19:59:05] python 3.13.5; script sha256=5e9d5d58e23eb52e
+[19:59:05] reading pseudobulk obs/var over HTTP range, column by column (X is NOT read)
+[20:01:22]   obs/high_mitochondrion n=244454
+[20:11:28]   obs/empty_droplet n=244454
+[20:11:28]   obs/scDblFinder.class n=244454
+[20:11:44] pseudobulk obs rows=244454 genes=15404
+[20:11:44] download https://object-store.rc.nectar.org.au/v1/AUTH_06d6e008e3e642da99d806ba3ea629c5/cellNexus-metadata/census_cell_metadata.2.3.0.parquet
+[20:18:13] input census_cell_metadata.2.3.0.parquet sha256=c1c523dea015e2c1 bytes=433860949
+[20:18:14] census sample meta rows=41937
+[20:18:15] donor units=66883
+[20:18:45] download https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_44/gencode.v44.basic.annotation.gtf.gz
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (28) Failed to connect to ftp.ebi.ac.uk:443 after 21032 ms: Could not connect to server
+curl: (56) schannel: server closed abruptly (missing close_notify)
+[20:22:44] input gencode.v44.basic.annotation.gtf.gz sha256=3e52f82c63f8fd86 bytes=29570410
+[20:22:53] gene coverage {'cellnexus_genes': 15404, 'found_in_gencode_v44_basic': 15404, 'protein_coding': 13743, 'multi_exon (separable intron vs exon)': 14728, 'with_canonical_3utr': 552}
+[20:22:53] download https://storage.googleapis.com/adult-gtex/annotations/v10/metadata-files/GTEx_Analysis_v10_Annotations_SubjectPhenotypesDS.txt
+[20:22:53] input GTEx_Analysis_v10_Annotations_SubjectPhenotypesDS.txt sha256=2313caeaaf3718ac bytes=20292
+[20:22:53] download https://storage.googleapis.com/adult-gtex/annotations/v10/metadata-files/GTEx_Analysis_v10_Annotations_SampleAttributesDS.txt
+[20:23:00] input GTEx_Analysis_v10_Annotations_SampleAttributesDS.txt sha256=98c246b3855edf62 bytes=38497961
+[20:23:00] gtex 981 donors, 68 tissues
+[20:23:00] DONE results/blinded_coverage_report.md
+EXIT 0

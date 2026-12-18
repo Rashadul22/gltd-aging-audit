@@ -1,0 +1,49 @@
+[21:36:13] REAL RUN: 47 tissues, B=1000
+[21:36:43]   Artery - Coronary: ok
+[21:36:44]   Adrenal Gland: ok
+[21:36:46]   Brain - Amygdala: ok
+[21:36:48]   Brain - Anterior cingulate cortex (BA24): ok
+[21:36:49]   Brain - Cerebellar Hemisphere: ok
+[21:36:50]   Artery - Aorta: ok
+[21:36:51]   Brain - Caudate (basal ganglia): ok
+[21:36:57]   Artery - Tibial: ok
+[21:37:01]   Adipose - Visceral (Omentum): ok
+[21:37:06]   Adipose - Subcutaneous: ok
+[21:37:17]   Brain - Cerebellum: ok
+[21:37:20]   Brain - Cortex: ok
+[21:37:21]   Brain - Frontal Cortex (BA9): ok
+[21:37:23]   Brain - Hippocampus: ok
+[21:37:24]   Brain - Hypothalamus: ok
+[21:37:26]   Brain - Putamen (basal ganglia): ok
+[21:37:26]   Brain - Nucleus accumbens (basal ganglia): ok
+[21:37:30]   Brain - Spinal cord (cervical c-1): ok
+[21:37:35]   Brain - Substantia nigra: ok
+[21:38:02]   Breast - Mammary Tissue: ok
+[21:38:08]   Esophagus - Gastroesophageal Junction: ok
+[21:38:10]   Kidney - Cortex: ok
+[21:38:11]   Colon - Sigmoid: ok
+[21:38:19]   Esophagus - Muscularis: ok
+[21:38:21]   Colon - Transverse: ok
+[21:38:22]   Esophagus - Mucosa: ok
+[21:38:22]   Liver: ok
+[21:38:25]   Heart - Left Ventricle: ok
+[21:38:26]   Heart - Atrial Appendage: ok
+[21:38:46]   Minor Salivary Gland: ok
+[21:39:05]   Ovary: ok
+[21:39:07]   Pancreas: ok
+[21:39:10]   Pituitary: ok
+[21:39:15]   Prostate: ok
+[21:39:15]   Lung: ok
+[21:39:16]   Nerve - Tibial: ok
+[21:39:17]   Muscle - Skeletal: ok
+[21:39:38]   Small Intestine - Terminal Ileum: ok
+[21:39:42]   Skin - Not Sun Exposed (Suprapubic): ok
+[21:39:48]   Skin - Sun Exposed (Lower leg): ok
+[21:39:51]   Uterus: ok
+[21:39:54]   Vagina: ok
+[21:39:57]   Spleen: ok
+[21:39:58]   Stomach: ok
+[21:40:05]   Testis: ok
+[21:40:13]   Thyroid: ok
+[21:40:18]   Whole Blood: ok
+[21:40:19] DONE H:\RESEARCH-PART-1\gltd_aging_audit\results\p3_gtex

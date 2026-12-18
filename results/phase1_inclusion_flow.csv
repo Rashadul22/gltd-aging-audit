@@ -1,0 +1,7 @@
+step,pb_rows,donors
+all pseudobulk rows,244454,4843
+"assay in 10x3 v2/v3, 10x5 v1/v2, Smart-seq2",129735,4517
+disease == normal,105671,3347
+age >= 18 y (age_days),93045,2997
+is_primary_data,93045,2997
+"QC: alive, not empty, not high mito, singlet",93045,2997

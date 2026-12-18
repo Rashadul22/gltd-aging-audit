@@ -1,0 +1,30 @@
+Under donor-level inference with permutation, age-associated long-gene decline was not consistent across adult
+human cell types. In blood, where donor numbers are large, classified strata went both ways, their sign followed the
+cohort and chemistry, and the classified strata followed mature transcript length more than intron length. Outside
+blood, strata were too small to detect or exclude moderate effects. In bulk GTEx data, brain differs from body as a
+group, but no single region passes a permutation test, and the difference is no longer distinguishable from the
+null once read metrics are adjusted.
+
+Three features of the analysis explain much of the gap with earlier reports. One is the unit of inference.
+Gene-length correlations computed from thousands of co-regulated genes have a wide null distribution; here,
+bootstrap intervals excluded zero in 25 strata, but only 4 strata survived permutation with false-discovery control,
+with 1,000 or 10,000 permutations, and the bootstrap was itself biased toward zero. Another is adjustment in bulk
+tissue: in body tissues, positive age-only correlations disappeared after composition adjustment, whereas the brain
+correlations weakened after adjustment for sample quality and death type and again after adjustment for intronic
+and 3$'$-bias read metrics. Intronic read fraction may itself change with transcription, so the last step may remove
+part of a real signal as well as artefact; the data cannot tell these apart. A third is cohort and chemistry, which
+changed the majority sign of the correlation in blood cell types.
+
+Alternative explanations remain. Brain single-cell data are entirely from nuclei, which carry more unspliced RNA than
+whole cells, so the positive neuronal correlations may reflect nuclear capture as well as biology; GTEx brain is
+post-mortem whole tissue. Blood cohorts may differ in sample handling (fresh or frozen cells, ambient RNA), which
+could shift gene-length effects. Coarse labels (neuron, epithelial, stromal) may mix subtypes whose proportions change
+with age. Age was modelled linearly, so an effect confined to late life could be missed.
+
+The study has further limits. No stratum met the equivalence criterion, so absence is not shown. Platform and cohort
+are confounded in blood. Composition scores are marker means, not formal deconvolution, and covered 17 body tissues.
+GTEx ages are 10-year bands. Single-exon genes were excluded by design. The GTEx permutation nulls permute raw age
+(null A) or age within death type (null B) rather than residuals (Freedman--Lane); the two nulls agreed. The
+pre-registered GTEx inference was bootstrap-only, and the analyses in amendments A4 to A6 are post hoc. Mouse
+data~\cite{parast2026diminished} and selective neuronal effects~\cite{jeffries2025single} remain compatible with our
+findings, which concern the consistency of the effect across human cell types.

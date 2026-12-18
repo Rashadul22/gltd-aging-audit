@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "gltd-aging-audit: pre-registered donor-level audit of age-associated long-gene expression decline"
+authors:
+  - family-names: Islam
+    given-names: Md Rashadul
+    affiliation: "Department of Computer Science and Engineering, Daffodil International University"
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT

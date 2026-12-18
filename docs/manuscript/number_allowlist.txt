@@ -1,0 +1,22 @@
+244454  # inclusion flow: all rows (also in ledger flow_0)
+92110  # inclusion flow adult rows (ledger flow_3)
+1000  # protocol constant: bootstrap draws / permutations (protocol section 3)
+1,000  # protocol constant
+25  # protocol constant: min donor units per stratum (also ledger sc_ci_excl0)
+30  # protocol constant: min age span (years)
+20  # protocol constant: min cells per unit
+10000  # protocol constant: min counts per unit
+10,000  # protocol constant
+18  # protocol constant: adult age (years)
+0.05  # protocol constant: BH q and ABSENT bounds
+100  # script 14: min samples per GTEx tissue
+50  # Discussion: "fewer than 50 donors" (brain strata 39-46 donors, ledger)
+44  # GENCODE v44 / donors (ledger n_units 44)
+13  # reference number / Python 3.13
+3.13  # Python version
+16  # reference count
+95  # confidence level (95%)
+256  # SHA-256
+15  # reference number
+5  # Smart-seq2 largest stratum donors (docs/phase1_findings.md)
+500  # protocol N3 constant: 500 invariant genes

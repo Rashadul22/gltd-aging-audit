@@ -1,0 +1,444 @@
+min_donors,tissue,cell_type,platforms,n_platforms
+15,Brodmann (1909) area 4,endothelial,10x3,1
+15,Brodmann (1909) area 4,glial,10x3,1
+15,Brodmann (1909) area 4,neuron,10x3,1
+15,Brodmann (1909) area 4,pericyte,10x3,1
+15,blood,Unknown,"10x3,10x5",2
+15,blood,Unknown.1,10x3,1
+15,blood,b,"10x3,10x5",2
+15,blood,b memory,"10x3,10x5",2
+15,blood,b naive,"10x3,10x5",2
+15,blood,cd14 mono,"10x3,10x5",2
+15,blood,cd14 mono.1,10x3,1
+15,blood,cd16 mono,"10x3,10x5",2
+15,blood,cd4 fh em,"10x3,10x5",2
+15,blood,cd4 naive,"10x3,10x5",2
+15,blood,cd4 tcm,"10x3,10x5",2
+15,blood,cd4 tcm.1,10x3,1
+15,blood,cd4 tem,"10x3,10x5",2
+15,blood,cd4 th1 em,"10x3,10x5",2
+15,blood,cd4 th1/th17 em,"10x3,10x5",2
+15,blood,cd4 th17 em,"10x3,10x5",2
+15,blood,cd4 th2 em,"10x3,10x5",2
+15,blood,cd8 naive,"10x3,10x5",2
+15,blood,cd8 tcm,"10x3,10x5",2
+15,blood,cd8 tem,"10x3,10x5",2
+15,blood,cdc,"10x3,10x5",2
+15,blood,cytotoxic,"10x3,10x5",2
+15,blood,dc,"10x3,10x5",2
+15,blood,erythrocyte,"10x3,10x5",2
+15,blood,ilc,"10x3,10x5",2
+15,blood,immune,"10x3,10x5",2
+15,blood,mait,"10x3,10x5",2
+15,blood,monocytic,"10x3,10x5",2
+15,blood,nk,"10x3,10x5",2
+15,blood,other,10x5,1
+15,blood,pdc,"10x3,10x5",2
+15,blood,plasma,"10x3,10x5",2
+15,blood,progenitor,"10x3,10x5",2
+15,blood,t,"10x3,10x5",2
+15,blood,t cd4,"10x3,10x5",2
+15,blood,t cd4.1,10x3,1
+15,blood,t cd8,"10x3,10x5",2
+15,blood,t cd8.1,10x3,1
+15,blood,t.1,10x3,1
+15,blood,tgd,"10x3,10x5",2
+15,blood,treg,"10x3,10x5",2
+15,breast,endocrine,10x3,1
+15,breast,endothelial,10x3,1
+15,breast,epithelial,10x3,1
+15,breast,immune,10x3,1
+15,breast,myoepithelial,10x3,1
+15,breast,pericyte,10x3,1
+15,breast,progenitor,10x3,1
+15,breast,stromal,10x3,1
+15,caudate lobe of liver,b,10x3,1
+15,caudate lobe of liver,b memory,10x3,1
+15,caudate lobe of liver,b naive,10x3,1
+15,caudate lobe of liver,blood,10x3,1
+15,caudate lobe of liver,cd8 tem,10x3,1
+15,caudate lobe of liver,cdc,10x3,1
+15,caudate lobe of liver,dc,10x3,1
+15,caudate lobe of liver,endothelial,10x3,1
+15,caudate lobe of liver,epithelial,10x3,1
+15,caudate lobe of liver,erythrocyte,10x3,1
+15,caudate lobe of liver,immune,10x3,1
+15,caudate lobe of liver,liver,10x3,1
+15,caudate lobe of liver,liver.1,10x3,1
+15,caudate lobe of liver,macrophage,10x3,1
+15,caudate lobe of liver,monocytic,10x3,1
+15,caudate lobe of liver,nk,10x3,1
+15,caudate lobe of liver,other,10x3,1
+15,caudate lobe of liver,plasma,10x3,1
+15,caudate lobe of liver,t cd4,10x3,1
+15,cerebral cortex,Unknown,10x3,1
+15,cerebral cortex,endothelial,10x3,1
+15,cerebral cortex,glial,10x3,1
+15,cerebral cortex,immune,10x3,1
+15,cerebral cortex,macrophage,10x3,1
+15,cerebral cortex,muscle,10x3,1
+15,cerebral cortex,neuron,10x3,1
+15,cerebral cortex,other,10x3,1
+15,cerebral cortex,pericyte,10x3,1
+15,cerebral cortex,progenitor,10x3,1
+15,cervical spinal cord white matter,endothelial,10x3,1
+15,cervical spinal cord white matter,glial,10x3,1
+15,cervical spinal cord white matter,immune,10x3,1
+15,cervical spinal cord white matter,macrophage,10x3,1
+15,cervical spinal cord white matter,muscle,10x3,1
+15,cervical spinal cord white matter,neuron,10x3,1
+15,cervical spinal cord white matter,pericyte,10x3,1
+15,cortex of kidney,b,10x3,1
+15,cortex of kidney,b memory,10x3,1
+15,cortex of kidney,b naive,10x3,1
+15,cortex of kidney,cd14 mono,10x3,1
+15,cortex of kidney,cd16 mono,10x3,1
+15,cortex of kidney,cd4 th1 em,10x3,1
+15,cortex of kidney,cd4 th1/th17 em,10x3,1
+15,cortex of kidney,cd4 th17 em,10x3,1
+15,cortex of kidney,cd4 th2 em,10x3,1
+15,cortex of kidney,cd8 tcm,10x3,1
+15,cortex of kidney,cd8 tem,10x3,1
+15,cortex of kidney,cdc,10x3,1
+15,cortex of kidney,cytotoxic,10x3,1
+15,cortex of kidney,endothelial,10x3,1
+15,cortex of kidney,epithelial,10x3,1
+15,cortex of kidney,immune,10x3,1
+15,cortex of kidney,macrophage,10x3,1
+15,cortex of kidney,mast,10x3,1
+15,cortex of kidney,monocytic,10x3,1
+15,cortex of kidney,nk,10x3,1
+15,cortex of kidney,nkt,10x3,1
+15,cortex of kidney,other,10x3,1
+15,cortex of kidney,plasma,10x3,1
+15,cortex of kidney,renal,10x3,1
+15,cortex of kidney,stromal,10x3,1
+15,cortex of kidney,t,10x3,1
+15,cortex of kidney,treg,10x3,1
+15,dorsolateral prefrontal cortex,endothelial,10x3,1
+15,dorsolateral prefrontal cortex,glial,10x3,1
+15,dorsolateral prefrontal cortex,neuron,10x3,1
+15,dorsolateral prefrontal cortex,neuron.1,10x3,1
+15,dorsolateral prefrontal cortex,pericyte,10x3,1
+15,fovea centralis,glial,10x3,1
+15,fovea centralis,neuron,10x3,1
+15,heart left ventricle,endothelial,10x3,1
+15,heart left ventricle,mast,10x3,1
+15,heart left ventricle,muscle,10x3,1
+15,heart left ventricle,neuron,10x3,1
+15,heart left ventricle,other,10x3,1
+15,heart left ventricle,pericyte,10x3,1
+15,interventricular septum,endothelial,10x3,1
+15,interventricular septum,mast,10x3,1
+15,interventricular septum,muscle,10x3,1
+15,interventricular septum,neuron,10x3,1
+15,interventricular septum,other,10x3,1
+15,interventricular septum,pericyte,10x3,1
+15,kidney,b memory,10x3,1
+15,kidney,b naive,10x3,1
+15,kidney,cd14 mono,10x3,1
+15,kidney,cd16 mono,10x3,1
+15,kidney,cd4 th1 em,10x3,1
+15,kidney,cd4 th1/th17 em,10x3,1
+15,kidney,cd4 th17 em,10x3,1
+15,kidney,cd8 tcm,10x3,1
+15,kidney,cd8 tem,10x3,1
+15,kidney,cdc,10x3,1
+15,kidney,cytotoxic,10x3,1
+15,kidney,endothelial,10x3,1
+15,kidney,epithelial,10x3,1
+15,kidney,epithelial.1,10x3,1
+15,kidney,immune,10x3,1
+15,kidney,macrophage,10x3,1
+15,kidney,monocytic,10x3,1
+15,kidney,nk,10x3,1
+15,kidney,nkt,10x3,1
+15,kidney,other,10x3,1
+15,kidney,pdc,10x3,1
+15,kidney,plasma,10x3,1
+15,kidney,renal,10x3,1
+15,kidney,stromal,10x3,1
+15,kidney,t,10x3,1
+15,kidney,treg,10x3,1
+15,liver,b,10x3,1
+15,liver,b memory,10x3,1
+15,liver,b naive,10x3,1
+15,liver,cd14 mono,10x3,1
+15,liver,cd16 mono,10x3,1
+15,liver,cd4 th1 em,10x3,1
+15,liver,cd4 th1/th17 em,10x3,1
+15,liver,cd4 th17 em,10x3,1
+15,liver,cd8 tcm,10x3,1
+15,liver,cd8 tem,10x3,1
+15,liver,endothelial,10x3,1
+15,liver,epithelial,10x3,1
+15,liver,macrophage,10x3,1
+15,liver,monocytic,10x3,1
+15,liver,pdc,10x3,1
+15,liver,plasma,10x3,1
+15,liver,progenitor,10x3,1
+15,liver,t,10x3,1
+15,liver,treg,10x3,1
+15,lung,Unknown,10x3,1
+15,lung,b,10x3,1
+15,lung,b memory,10x3,1
+15,lung,b naive,10x3,1
+15,lung,cd14 mono,10x3,1
+15,lung,cd16 mono,10x3,1
+15,lung,cd4 fh em,10x3,1
+15,lung,cd4 naive,10x3,1
+15,lung,cd4 tcm,10x3,1
+15,lung,cd4 th1 em,10x3,1
+15,lung,cd4 th1/th17 em,10x3,1
+15,lung,cd4 th17 em,10x3,1
+15,lung,cd4 th2 em,10x3,1
+15,lung,cd8 tcm,10x3,1
+15,lung,cd8 tem,10x3,1
+15,lung,cdc,10x3,1
+15,lung,cytotoxic,10x3,1
+15,lung,dc,10x3,1
+15,lung,endothelial,10x3,1
+15,lung,epithelial,10x3,1
+15,lung,macrophage,10x3,1
+15,lung,mast,10x3,1
+15,lung,monocytic,10x3,1
+15,lung,muscle,10x3,1
+15,lung,nk,10x3,1
+15,lung,other,10x3,1
+15,lung,pdc,10x3,1
+15,lung,pericyte,10x3,1
+15,lung,plasma,10x3,1
+15,lung,pneumocyte,10x3,1
+15,lung,progenitor,10x3,1
+15,lung,secretory,10x3,1
+15,lung,stromal,10x3,1
+15,lung,t,10x3,1
+15,lung,t cd4,10x3,1
+15,lung,t cd8,10x3,1
+15,lung,treg,10x3,1
+15,lung parenchyma,b,"10x3,10x5",2
+15,lung parenchyma,b memory,10x5,1
+15,lung parenchyma,b naive,10x5,1
+15,lung parenchyma,cd14 mono,"10x3,10x5",2
+15,lung parenchyma,cd16 mono,10x5,1
+15,lung parenchyma,cd4 th1 em,10x5,1
+15,lung parenchyma,cd4 th1/th17 em,10x5,1
+15,lung parenchyma,cd4 th17 em,10x5,1
+15,lung parenchyma,cd4 th2 em,10x5,1
+15,lung parenchyma,cd8 tcm,10x5,1
+15,lung parenchyma,cd8 tem,10x5,1
+15,lung parenchyma,cdc,"10x3,10x5",2
+15,lung parenchyma,cytotoxic,10x5,1
+15,lung parenchyma,endothelial,"10x3,10x5",2
+15,lung parenchyma,epithelial,"10x3,10x5",2
+15,lung parenchyma,macrophage,"10x3,10x5",2
+15,lung parenchyma,mast,"10x3,10x5",2
+15,lung parenchyma,monocytic,"10x3,10x5",2
+15,lung parenchyma,muscle,"10x3,10x5",2
+15,lung parenchyma,nk,"10x3,10x5",2
+15,lung parenchyma,other,"10x3,10x5",2
+15,lung parenchyma,pericyte,10x5,1
+15,lung parenchyma,plasma,"10x3,10x5",2
+15,lung parenchyma,pneumocyte,"10x3,10x5",2
+15,lung parenchyma,progenitor,"10x3,10x5",2
+15,lung parenchyma,secretory,10x5,1
+15,lung parenchyma,stromal,10x5,1
+15,lung parenchyma,t,10x5,1
+15,lung parenchyma,t cd4,"10x3,10x5",2
+15,lung parenchyma,t cd8,10x5,1
+15,lung parenchyma,treg,"10x3,10x5",2
+15,macula lutea,glial,10x3,1
+15,macula lutea,neuron,10x3,1
+15,macula lutea,neuron.1,10x3,1
+15,middle temporal gyrus,endothelial,10x3,1
+15,middle temporal gyrus,glial,10x3,1
+15,middle temporal gyrus,neuron,10x3,1
+15,middle temporal gyrus,neuron.1,10x3,1
+15,middle temporal gyrus,pericyte,10x3,1
+15,peripheral region of retina,glial,10x3,1
+15,peripheral region of retina,neuron,10x3,1
+15,peripheral region of retina,neuron.1,10x3,1
+15,respiratory airway,b,10x3,1
+15,respiratory airway,b memory,10x3,1
+15,respiratory airway,cd14 mono,10x3,1
+15,respiratory airway,cd4 fh em,10x3,1
+15,respiratory airway,cd4 th1/th17 em,10x3,1
+15,respiratory airway,cd4 th17 em,10x3,1
+15,respiratory airway,cd4 th2 em,10x3,1
+15,respiratory airway,cd8 tcm,10x3,1
+15,respiratory airway,cd8 tem,10x3,1
+15,respiratory airway,cdc,10x3,1
+15,respiratory airway,cytotoxic,10x3,1
+15,respiratory airway,endocrine,10x3,1
+15,respiratory airway,endothelial,10x3,1
+15,respiratory airway,epithelial,10x3,1
+15,respiratory airway,macrophage,10x3,1
+15,respiratory airway,mast,10x3,1
+15,respiratory airway,monocytic,10x3,1
+15,respiratory airway,muscle,10x3,1
+15,respiratory airway,nk,10x3,1
+15,respiratory airway,other,10x3,1
+15,respiratory airway,pdc,10x3,1
+15,respiratory airway,plasma,10x3,1
+15,respiratory airway,progenitor,10x3,1
+15,respiratory airway,secretory,10x3,1
+15,respiratory airway,t cd4,10x3,1
+15,respiratory airway,t cd8,10x3,1
+15,respiratory airway,treg,10x3,1
+25,blood,Unknown,"10x3,10x5",2
+25,blood,Unknown.1,10x3,1
+25,blood,b,"10x3,10x5",2
+25,blood,b memory,"10x3,10x5",2
+25,blood,b naive,"10x3,10x5",2
+25,blood,cd14 mono,"10x3,10x5",2
+25,blood,cd14 mono.1,10x3,1
+25,blood,cd16 mono,"10x3,10x5",2
+25,blood,cd4 fh em,"10x3,10x5",2
+25,blood,cd4 naive,"10x3,10x5",2
+25,blood,cd4 tcm,"10x3,10x5",2
+25,blood,cd4 tem,"10x3,10x5",2
+25,blood,cd4 th1 em,"10x3,10x5",2
+25,blood,cd4 th1/th17 em,"10x3,10x5",2
+25,blood,cd4 th17 em,"10x3,10x5",2
+25,blood,cd4 th2 em,"10x3,10x5",2
+25,blood,cd8 naive,"10x3,10x5",2
+25,blood,cd8 tcm,"10x3,10x5",2
+25,blood,cd8 tem,"10x3,10x5",2
+25,blood,cdc,"10x3,10x5",2
+25,blood,cytotoxic,"10x3,10x5",2
+25,blood,erythrocyte,"10x3,10x5",2
+25,blood,ilc,"10x3,10x5",2
+25,blood,immune,"10x3,10x5",2
+25,blood,mait,"10x3,10x5",2
+25,blood,monocytic,"10x3,10x5",2
+25,blood,nk,"10x3,10x5",2
+25,blood,other,10x5,1
+25,blood,pdc,"10x3,10x5",2
+25,blood,plasma,"10x3,10x5",2
+25,blood,progenitor,"10x3,10x5",2
+25,blood,t,"10x3,10x5",2
+25,blood,t cd4,"10x3,10x5",2
+25,blood,t cd4.1,10x3,1
+25,blood,t cd8,"10x3,10x5",2
+25,blood,t cd8.1,10x3,1
+25,blood,t.1,10x3,1
+25,blood,tgd,"10x3,10x5",2
+25,blood,treg,"10x3,10x5",2
+25,breast,endocrine,10x3,1
+25,breast,endothelial,10x3,1
+25,breast,epithelial,10x3,1
+25,breast,immune,10x3,1
+25,breast,myoepithelial,10x3,1
+25,breast,pericyte,10x3,1
+25,breast,progenitor,10x3,1
+25,breast,stromal,10x3,1
+25,caudate lobe of liver,b,10x3,1
+25,caudate lobe of liver,b naive,10x3,1
+25,caudate lobe of liver,endothelial,10x3,1
+25,caudate lobe of liver,erythrocyte,10x3,1
+25,caudate lobe of liver,immune,10x3,1
+25,caudate lobe of liver,liver,10x3,1
+25,caudate lobe of liver,monocytic,10x3,1
+25,caudate lobe of liver,other,10x3,1
+25,caudate lobe of liver,plasma,10x3,1
+25,cerebral cortex,Unknown,10x3,1
+25,cerebral cortex,endothelial,10x3,1
+25,cerebral cortex,glial,10x3,1
+25,cerebral cortex,immune,10x3,1
+25,cerebral cortex,macrophage,10x3,1
+25,cerebral cortex,muscle,10x3,1
+25,cerebral cortex,neuron,10x3,1
+25,cerebral cortex,other,10x3,1
+25,cerebral cortex,pericyte,10x3,1
+25,cerebral cortex,progenitor,10x3,1
+25,cortex of kidney,cd14 mono,10x3,1
+25,cortex of kidney,cd16 mono,10x3,1
+25,cortex of kidney,cdc,10x3,1
+25,cortex of kidney,endothelial,10x3,1
+25,cortex of kidney,epithelial,10x3,1
+25,cortex of kidney,immune,10x3,1
+25,cortex of kidney,macrophage,10x3,1
+25,cortex of kidney,monocytic,10x3,1
+25,cortex of kidney,nkt,10x3,1
+25,cortex of kidney,renal,10x3,1
+25,cortex of kidney,stromal,10x3,1
+25,cortex of kidney,t,10x3,1
+25,dorsolateral prefrontal cortex,endothelial,10x3,1
+25,dorsolateral prefrontal cortex,glial,10x3,1
+25,dorsolateral prefrontal cortex,neuron,10x3,1
+25,dorsolateral prefrontal cortex,neuron.1,10x3,1
+25,dorsolateral prefrontal cortex,pericyte,10x3,1
+25,fovea centralis,neuron,10x3,1
+25,kidney,cd14 mono,10x3,1
+25,kidney,cd16 mono,10x3,1
+25,kidney,cd4 th1 em,10x3,1
+25,kidney,cd4 th1/th17 em,10x3,1
+25,kidney,cd8 tem,10x3,1
+25,kidney,cdc,10x3,1
+25,kidney,cytotoxic,10x3,1
+25,kidney,endothelial,10x3,1
+25,kidney,epithelial,10x3,1
+25,kidney,immune,10x3,1
+25,kidney,macrophage,10x3,1
+25,kidney,nk,10x3,1
+25,kidney,nkt,10x3,1
+25,kidney,renal,10x3,1
+25,kidney,stromal,10x3,1
+25,kidney,t,10x3,1
+25,lung,b,10x3,1
+25,lung,b memory,10x3,1
+25,lung,cd14 mono,10x3,1
+25,lung,cd16 mono,10x3,1
+25,lung,cd4 fh em,10x3,1
+25,lung,cd4 tcm,10x3,1
+25,lung,cd4 th1 em,10x3,1
+25,lung,cd4 th1/th17 em,10x3,1
+25,lung,cd4 th17 em,10x3,1
+25,lung,cd4 th2 em,10x3,1
+25,lung,cd8 tcm,10x3,1
+25,lung,cd8 tem,10x3,1
+25,lung,cdc,10x3,1
+25,lung,cytotoxic,10x3,1
+25,lung,endothelial,10x3,1
+25,lung,epithelial,10x3,1
+25,lung,macrophage,10x3,1
+25,lung,monocytic,10x3,1
+25,lung,other,10x3,1
+25,lung,plasma,10x3,1
+25,lung,pneumocyte,10x3,1
+25,lung,progenitor,10x3,1
+25,lung,stromal,10x3,1
+25,lung,t,10x3,1
+25,lung,t cd4,10x3,1
+25,lung,t cd8,10x3,1
+25,lung,treg,10x3,1
+25,lung parenchyma,cd14 mono,10x5,1
+25,lung parenchyma,cd8 tcm,10x5,1
+25,lung parenchyma,cd8 tem,10x5,1
+25,lung parenchyma,cdc,10x5,1
+25,lung parenchyma,endothelial,10x5,1
+25,lung parenchyma,epithelial,10x5,1
+25,lung parenchyma,macrophage,10x5,1
+25,lung parenchyma,mast,10x5,1
+25,lung parenchyma,monocytic,10x5,1
+25,lung parenchyma,muscle,10x5,1
+25,lung parenchyma,nk,10x5,1
+25,lung parenchyma,other,10x5,1
+25,lung parenchyma,plasma,10x5,1
+25,lung parenchyma,pneumocyte,10x5,1
+25,lung parenchyma,progenitor,10x5,1
+25,lung parenchyma,secretory,10x5,1
+25,lung parenchyma,t cd4,10x5,1
+25,lung parenchyma,t cd8,10x5,1
+25,lung parenchyma,treg,10x5,1
+25,middle temporal gyrus,endothelial,10x3,1
+25,middle temporal gyrus,glial,10x3,1
+25,middle temporal gyrus,neuron,10x3,1
+25,middle temporal gyrus,neuron.1,10x3,1
+25,middle temporal gyrus,pericyte,10x3,1
+25,peripheral region of retina,glial,10x3,1
+25,peripheral region of retina,neuron,10x3,1
+25,respiratory airway,endocrine,10x3,1
+25,respiratory airway,epithelial,10x3,1
+25,respiratory airway,other,10x3,1
+25,respiratory airway,secretory,10x3,1
