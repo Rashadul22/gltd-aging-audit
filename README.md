@@ -1,5 +1,7 @@
 # Age-associated long-gene expression decline in human cell types: a pre-registered donor-level audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25392480.svg)](https://doi.org/10.5281/zenodo.25392480)
+
 Code, frozen protocol, amendments, SHA-256 hashes, results and manuscript source for:
 
 > Islam MR. *A pre-registered donor-level analysis finds no consistent age-associated decline of long-gene

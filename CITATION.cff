@@ -5,6 +5,8 @@ authors:
   - family-names: Islam
     given-names: Md Rashadul
     affiliation: "Department of Computer Science and Engineering, Daffodil International University"
+    orcid: "https://orcid.org/0009-0007-7682-2819"
 version: 1.0.0
+doi: 10.5281/zenodo.25392480
 date-released: 2026-12-18
 license: MIT
