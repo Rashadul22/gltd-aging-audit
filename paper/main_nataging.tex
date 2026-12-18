@@ -1,0 +1,87 @@
+%% Genome Biology submission draft (Springer Nature sn-jnl template, numbered references), 18 December 2026.
+%% Compile with pdfLaTeX + BibTeX. Numbers come from docs/claims_ledger.md (check_numbers.py).
+\documentclass[pdflatex,sn-nature]{sn-jnl}
+
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{makecell}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage[above]{placeins}
+\usepackage{flafter}
+\setcounter{secnumdepth}{0}
+\newcommand{\pending}[1]{\textcolor{red}{[#1]}}
+\newcommand{\supp}[1]{Supplementary Table~#1}
+
+\usepackage[switch]{lineno}
+\begin{document}
+\linenumbers
+
+\title[Long-gene expression and age in human cell types]{A pre-registered donor-level analysis finds no consistent
+age-associated decline of long-gene expression across human cell types}
+
+\author*[1]{\fnm{Md Rashadul} \sur{Islam}}\email{islam15-6062@s.diu.edu.bd}
+\affil[1]{\orgdiv{Department of Computer Science and Engineering}, \orgname{Daffodil International University},
+\orgaddress{\street{Ashulia, Savar}, \city{Dhaka}, \postcode{1341}, \country{Bangladesh}}}
+
+\abstract{\input{sections/abstract_na}}
+
+\keywords{ageing, gene length, transcription, single-cell RNA-seq, GTEx, pre-registration, permutation inference}
+
+\maketitle
+
+
+\input{sections/background}
+
+\section{Results}\label{sec:results}
+\input{sections/results}
+
+\section{Discussion}\label{sec:discussion}
+\input{sections/discussion}
+
+
+\input{sections/conclusions}
+
+\section{Methods}\label{sec:methods}
+\input{sections/methods}
+
+\FloatBarrier
+\bmhead{Supplementary information}
+Supplementary Tables 1--5 (one Excel workbook, sheets S1 to S5): Supplementary Table 1, single-cell datasets;
+Supplementary Table 2, primary strata with all statistics; Supplementary Table 3, GTEx tissues and waterfall steps;
+Supplementary Table 4, composition marker genes; Supplementary Table 5, gene-feature coefficients of the classified
+strata.
+
+\bmhead{Data availability}
+All data are open access: cellNexus pseudobulk counts (Zenodo, \url{https://doi.org/10.5281/zenodo.22668580}) and
+GTEx v10 open-access gene counts and annotations (\url{https://gtexportal.org}).
+
+\bmhead{Code availability}
+Scripts, the frozen protocol, amendments, SHA-256 hashes and result tables: \url{https://github.com/Rashadul22/gltd-aging-audit} (release v1.0.0; archived on Zenodo, \url{https://doi.org/10.5281/zenodo.25392480}).
+
+\bmhead{Acknowledgements}
+The author thanks Dr. Md. Ali Hossain, Associate Professor, Department of Computer Science and Engineering,
+Daffodil International University, for guidance and supervision. The Genotype-Tissue Expression (GTEx) Project
+was supported by the Common Fund of the Office of the Director of the National Institutes of Health, and by NCI,
+NHGRI, NHLBI, NIDA, NIMH and NINDS; the data used here were obtained from the GTEx Portal on 18 December 2026. We
+thank the authors of the datasets collected in cellNexus and the CZ CELLxGENE Census for making them openly
+available.
+
+\bmhead{Funding}
+This research received no specific funding.
+
+\bmhead{Author contributions}
+M.R.I. (ORCID 0009-0007-7682-2819) designed the study, pre-registered the protocol, performed all analyses and wrote the manuscript.
+
+\bmhead{Competing interests}
+The author declares no competing interests.
+
+\bmhead{Ethics approval}
+Not applicable: analysis of de-identified open-access data.
+
+\bibliography{refs}
+
+\end{document}

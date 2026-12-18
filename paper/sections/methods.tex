@@ -44,8 +44,7 @@ GTEx v10 open-access gene counts and annotations~\cite{gtex2020atlas} were used,
 tissue. Tissues needed at least 100 samples before samples with missing covariates were removed. Age was coded as the
 midpoint of each 10-year band. Covariates entered in steps W1 to W5 (Results); death type (Hardy scale) was
 categorical. Composition scores were means of standardised marker genes (canonical markers in brain; the 50 top markers per
-cell type from matched cellNexus tissues in body; scores with at least 3 expressed markers; Additional file 1: Table
-S4), and marker genes were removed from the length statistic at W4 and W5.
+cell type from matched cellNexus tissues in body; scores with at least 3 expressed markers; \supp{4}), and marker genes were removed from the length statistic at W4 and W5.
 Brain-minus-body differences used a joint donor bootstrap. The degradation detector was $\rho$ between log10
 intron length and the coefficients of RIN, ischaemic time and the GTEx 3$'$-bias metric SM3PBMN.
 
@@ -61,5 +60,7 @@ suspension type (cell or nucleus) from the cell metadata. Amendment A6 repeated 
 also gave joint nulls for the blood platform difference in median $\rho$ over the 17 paired cell types and for tissue
 medians; and it extended nulls A and B to W5.
 
-\subsection{Software}
-Python 3.13 with NumPy, SciPy, pandas and statsmodels.
+\subsection{Software and use of AI tools}
+Python 3.13 with NumPy, SciPy, pandas and statsmodels. Analysis code and draft text were prepared with the assistance of Claude (Anthropic), a large language model, under
+the author's direction. The author specified the study, checked every result against the stored outputs and takes
+full responsibility for the content.

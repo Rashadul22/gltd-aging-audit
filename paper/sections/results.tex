@@ -2,7 +2,7 @@
 
 The study followed a protocol frozen before any age statistic was computed (Fig.~\ref{fig:design}). Single-cell
 data came from the cellNexus pseudobulk archive~\cite{shen2026cellnexus,shen2026zenodo} (Table~\ref{tab:data};
-Additional file 1: Table S1). From 244,454 sample-by-cell-type rows, 92,110 met the inclusion rules (adult, normal,
+\supp{1}). From 244,454 sample-by-cell-type rows, 92,110 met the inclusion rules (adult, normal,
 10x 3$'$ or 10x 5$'$). Counts were summed to one unit per donor, dataset, platform, tissue and cell type, and strata
 needed at least 25 donor units, an age span of at least 30 years and an age standard deviation of at least 8 years.
 Sixty-six strata from 31 datasets were analysed. Within each stratum, a per-gene linear model estimated the age
@@ -14,12 +14,19 @@ of donor age within dataset and sex (Methods).
 \begin{figure}[!t]
 \centering
 \includegraphics[width=\textwidth]{figures/fig0_design.pdf}
-\caption{Study design. \textbf{a}, Order of work: the protocol was frozen after a coverage audit that read no
-expression values; the main analysis was run once; later analyses are labelled post hoc. \textbf{b}, Data: donor-level
-single-cell pseudobulk and GTEx bulk RNA-seq. \textbf{c}, Statistic: per gene, the age coefficient from a linear
-model; per stratum or tissue, $\rho$ between these coefficients and log10 intron length (schematic, not data).
-\textbf{d}, Inference with the donor as the unit and the pre-registered classes. \textbf{e}, Controls and
-alternative explanations tested. CPM, counts per million; BH, Benjamini--Hochberg.}
+\caption{Study design and data. \textbf{a}, Order of work (top): the protocol was frozen after a coverage audit
+that read no expression values, the main analysis was run once and later analyses are labelled post hoc. Pipeline
+(bottom, schematic): counts were summed per donor and cell type (single cell) or taken per donor and tissue
+(GTEx); for each gene, a linear model gave the age coefficient $\beta$, adjusted for sex, library
+size, chemistry version and dataset (GTEx: covariates W1 to W5); $\rho$ is the Spearman correlation between
+$\beta$ and log10 intron length across genes, one value per stratum or tissue. \textbf{b}, Donors per
+single-cell stratum (66 strata, log scale), by tissue group and chemistry. \textbf{c}, Donors per GTEx tissue,
+brain regions in blue. \textbf{d}, Example of inference for one stratum (CD8 naive T cells, blood, 10x 3$'$):
+observed $\rho$ with its 95\% donor-cluster bootstrap interval, against the null distribution from 10,000
+permutations of donor age within dataset and sex (post hoc joint permutation, amendment A6). \textbf{e},
+Pre-registered classes (schematic): decline or reverse when the interval excludes zero and the permutation result
+survives false-discovery control, absent when the interval lies within $\pm$0.05 (grey band), otherwise
+inconclusive.}
 \label{fig:design}
 \end{figure}
 
@@ -39,7 +46,7 @@ the cell metadata). Suspension type was constant within 29 of the 30 datasets wh
 stratum the dataset term absorbs it, but between tissues it cannot be separated from tissue.
 
 Bulk data were GTEx v10~\cite{gtex2020atlas}: 47 tissues with 83 to 756 donors each (15,907 samples, one per donor
-and tissue; Additional file 1: Table S3). The model added covariates in five steps (W1 age only; W2 plus RIN and
+and tissue; \supp{3}). The model added covariates in five steps (W1 age only; W2 plus RIN and
 ischaemic time; W3 plus death type, sex, centre and batch year; W4 plus cell-composition scores; W5 plus intronic
 and 3$'$-bias read metrics).
 
@@ -126,7 +133,7 @@ step; W5 adds intronic and 3$'$-bias read metrics. GTEx v10, one sample per dono
 \label{fig:gtex}
 \end{figure}
 
-Composition scores existed for all brain regions and 17 body tissues (markers in Additional file 1: Table S4), so we
+Composition scores existed for all brain regions and 17 body tissues (markers in \supp{4}), so we
 compared brain with the same 17 body tissues at every step (post hoc; Fig.~\ref{fig:gtex}d). The brain median was
 $-$0.195 with age only, $-$0.156 at W2, $-$0.119 at W3, $-$0.166 at W4 and $-$0.113 at W5; the median of the 17 body
 tissues was 0.104, 0.112, 0.113, $-$0.002 and $-$0.004. The brain-minus-body difference was $-$0.298 with age only
@@ -145,7 +152,7 @@ Seventeen blood cell types had primary strata on both 10x 3$'$ and 10x 5$'$. In 
 5$'$ (difference 0.08 to 0.42), and the bootstrap interval of the difference excluded zero in 16
 (Fig.~\ref{fig:platform}). The difference in median $\rho$ between platforms was 0.225 (joint donor-age permutation
 $P=0.0092$; post hoc), and it kept its sign in a common age window (S3) and after thinning all units to the same
-depth (S4). Each platform's donors come mostly from one dataset (Additional file 1: Table S1). The large 10x 5$'$
+depth (S4). Each platform's donors come mostly from one dataset (\supp{1}). The large 10x 5$'$
 dataset (median 370 donors per stratum) contributed to 21 of the 22 10x 5$'$ strata, and 20 of these 21 had
 $\rho>0$; within the large 10x 3$'$ dataset (median 508), 4 of 17 had $\rho>0$, so the majority sign differed between
 the two cohorts rather than the sign in every cell type. Three small datasets of about 11 donors per stratum had
@@ -178,8 +185,7 @@ negative coefficients (call: mixed) (Fig.~\ref{fig:controls}e). Neither met the 
 which requires a negative intron coefficient with no negative mature or 3$'$ UTR coefficient. The two REVERSE strata
 mirrored this (post hoc; same standardised scale): mature length had positive coefficients (B naive 0.018, lower
 bound 0.011; regulatory T 0.022, lower bound 0.016), intron length had positive coefficients several times smaller
-(0.0025 and 0.0038), and 3$'$ UTR length had negative coefficients (all seven features in Additional file 1: Table
-S5). In blood, the classified strata in both directions follow mature transcript length more than intron length.
+(0.0025 and 0.0038), and 3$'$ UTR length had negative coefficients (all seven features in \supp{5}). In blood, the classified strata in both directions follow mature transcript length more than intron length.
 
 \begin{figure}[!t]
 \centering
@@ -191,6 +197,6 @@ coefficient per GTEx tissue (W3) with 95\% interval; green, interval above zero.
 the shortest and longest intron-length quintiles under five normalisations (N0 log2 counts per million; N1 TMM; N2
 median-of-ratios; N3 invariant-gene size factors; N4 high-abundance gene families removed) for the two DECLINE
 strata. \textbf{e}, Standardised coefficients of five of the seven gene features (transcript count and detection
-rate not shown; all in Additional file 1: Table S5) on the age coefficient for the same strata.}
+rate not shown; all in \supp{5}) on the age coefficient for the same strata.}
 \label{fig:controls}
 \end{figure}
